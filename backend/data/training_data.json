@@ -1,0 +1,6827 @@
+[
+  {
+    "text": "Heittopaikka, joka on korkeintaan metrin etäisyydellä siitä OB-rajan kohdasta, joka on lähimpänä OB:lle päätyneen heitetyn kiekon paikkaa.",
+    "entities": [
+      [
+        34,
+        40,
+        "QUANTITY"
+      ],
+      [
+        97,
+        103,
+        "ORG"
+      ],
+      [
+        123,
+        129,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Kun ainoa kysymys on, sovelletaanko rangaistusheittoa (ks. Valitukset, 801.03).\n\nE. Varaheittosarjan aloittamiseksi pelaajan on tehtävä kaikki seuraavat asiat tavalla, joka on ymmärrettävä koko ryhmälle:\n\n    ilmoitettava, että aloittaa varaheittosarjan; ja\n    kerrottava, miksi aloittaa varaheittosarjan; ja\n    selitettävä, mitä heittosarjaa käytetään minkäkin ratkaisun toteutuessa.",
+    "entities": [
+      [
+        36,
+        53,
+        "PENALTY"
+      ],
+      [
+        71,
+        77,
+        "RULE_REF"
+      ],
+      [
+        81,
+        83,
+        "PERSON"
+      ],
+      [
+        116,
+        124,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Kun pelaaja harkitsee heiton hylkäämistä (ks. 809.01).",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        22,
+        28,
+        "GAME_CONCEPT"
+      ],
+      [
+        46,
+        52,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Kiekko on pelialueen ulkopuolella (OB:lla), jos sen paikka on selvästi kokonaan pelialueen ulkopuolella.",
+    "entities": [
+      [
+        10,
+        33,
+        "AREA"
+      ],
+      [
+        35,
+        41,
+        "GAME_CONCEPT"
+      ],
+      [
+        80,
+        103,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja on suorittanut loppuun väylän, joka ei kuulu kyseisen kierroksen rataan.",
+    "entities": [
+      [
+        31,
+        37,
+        "GAME_CONCEPT"
+      ],
+      [
+        62,
+        72,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöä 805.03 ei noudateta, mikäli kiekon katsotaan olevan pelialueen ulkopuolella (OB).",
+    "entities": [
+      [
+        8,
+        14,
+        "RULE_REF"
+      ],
+      [
+        36,
+        42,
+        "EQUIPMENT"
+      ],
+      [
+        60,
+        83,
+        "GAME_CONCEPT"
+      ],
+      [
+        85,
+        87,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja ei ole paikalla omassa ryhmässään ryhmän kierroksen alkaessa, hänet katsotaan poissa olevaksi, eikä hän pelaa väylää.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        53,
+        63,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "2: Pelaajaluokat ja kelpoisuus\n\n2.01 Yleistä\n2.02 Poikkeustapaukset\n2.03 Statuksen muuttaminen\n2.04 Prot amatööriluokissa, amatöörit pro-luokissa\n2.05 Aitoamatööri\n\nOsa 3: Pelaajien käyttäytyminen\n\n3.01",
+    "entities": [
+      [
+        0,
+        2,
+        "ORDINAL"
+      ],
+      [
+        95,
+        104,
+        "ROLE"
+      ],
+      [
+        169,
+        171,
+        "ORDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Heitosta johtuvia rangaistuksia ovat: kiekko pelialueen ulkopuolella (OB), kiekko rangaistusalueella (hazard), väärin pelattu mando, kiekko yli 2 metrin korkeudessa, heittoasentovirhe, heittopaikan merkkausvirhe, vapautuksen ottaminen väärin ja kadonnut kiekko.",
+    "entities": [
+      [
+        38,
+        44,
+        "EQUIPMENT"
+      ],
+      [
+        45,
+        68,
+        "AREA"
+      ],
+      [
+        70,
+        72,
+        "AREA"
+      ],
+      [
+        75,
+        81,
+        "EQUIPMENT"
+      ],
+      [
+        82,
+        100,
+        "AREA"
+      ],
+      [
+        102,
+        108,
+        "AREA"
+      ],
+      [
+        126,
+        131,
+        "AREA"
+      ],
+      [
+        133,
+        139,
+        "EQUIPMENT"
+      ],
+      [
+        144,
+        152,
+        "MEASUREMENT"
+      ],
+      [
+        166,
+        183,
+        "THROW_TYPE"
+      ],
+      [
+        185,
+        197,
+        "THROW_TYPE"
+      ],
+      [
+        245,
+        260,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "805.01 Kiekon paikan määräytyminen\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        36,
+        38,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekko on veden tai puun osien varassa ja liikkuu ainoastaan veden, tuulen tai puun osien liikkeen vuoksi, sen katsotaan jääneen paikalleen.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Heittopaikka korkeintaan metrin päässä siitä kohdasta, jossa kiekko edellisen kerran oli pelialueella.",
+    "entities": [
+      [
+        25,
+        38,
+        "MEASUREMENT"
+      ],
+      [
+        61,
+        67,
+        "EQUIPMENT"
+      ],
+      [
+        89,
+        101,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heitto tai toiminto rikkoo useampaa sääntöä se tuomitaan sen säännön mukaan, josta seuraa eniten rangaistusheittoja.",
+    "entities": [
+      [
+        4,
+        10,
+        "GAME_CONCEPT"
+      ],
+      [
+        101,
+        119,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi kuitenkin tuomita oman rikkeensä ilman vahvistusta, ellei toinen saman ryhmän pelaaja tai virallinen toimitsija sitä vastusta.",
+    "entities": [
+      [
+        70,
+        76,
+        "ORDINAL"
+      ],
+      [
+        90,
+        97,
+        "ROLE"
+      ],
+      [
+        102,
+        123,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos OB:lle päätyneitä heittoja varten on määritetty drop zone, kilpailunjohtaja voi etukäteen määritellä, että pelaajat voivat halutessaan mennä suoraan drop zonelle, jolloin tulokseen lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        4,
+        10,
+        "ORG"
+      ],
+      [
+        52,
+        61,
+        "AREA"
+      ],
+      [
+        63,
+        79,
+        "ROLE"
+      ],
+      [
+        111,
+        119,
+        "ROLE"
+      ],
+      [
+        153,
+        165,
+        "AREA"
+      ],
+      [
+        175,
+        184,
+        "GAME_CONCEPT"
+      ],
+      [
+        194,
+        217,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Ryhmä on aloittanut pelaamisen väylältä, joka on eri kuin johon ryhmä on määrätty.",
+    "entities": [
+      [
+        31,
+        39,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja tietoisesti puuttuu peliin millä tahansa seuraavista tavoista, hänen tulokseensa lisätään kaksi rangaistusheittoa:\n\n    Muuttaa heitetyn kiekon lentosuuntaa (muuten kuin estääkseen loukkaantumisen); tai,\n    Siirtää tai pyrkii piilottamaan heitettyä kiekkoa tai miniä (muuten kuin tunnistaakseen, hakeakseen tai merkitäkseen tai, kuten on säännön 810.H. mukaan sallittua).\n\nG. Pelaajien ei tule seisoa sellaisessa paikassa tai jättää varusteitaan siten, että se voi johtaa peliin puuttumiseen.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        102,
+        125,
+        "PENALTY"
+      ],
+      [
+        149,
+        155,
+        "EQUIPMENT"
+      ],
+      [
+        262,
+        269,
+        "EQUIPMENT"
+      ],
+      [
+        359,
+        365,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "Heittopaikkaa ei muuteta vaan peliä jatketaan normaalisti kiekon paikasta.",
+    "entities": [
+      [
+        58,
+        64,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pakollinen vapautusalue on mikä tahansa kilpailunjohtajan erikseen ennen kierrosta määrittämä alue, josta ei saa pelata. \n\nB.",
+    "entities": [
+      [
+        0,
+        23,
+        "AREA"
+      ],
+      [
+        40,
+        57,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle ei lisätä rangaistusheittoa kuten kohdassa 806.02.D.\n    Koska rangaistusheittoa ei lisätä, pelaaja ei saa ottaa valinnaista vapautusta ilman rangaistusta (ks. 803.02.E ja 806.02.B.2).",
+    "entities": [
+      [
+        21,
+        38,
+        "PENALTY"
+      ],
+      [
+        54,
+        63,
+        "PRODUCT"
+      ],
+      [
+        74,
+        91,
+        "PENALTY"
+      ],
+      [
+        103,
+        110,
+        "ROLE"
+      ],
+      [
+        171,
+        179,
+        "RULE_REF"
+      ],
+      [
+        183,
+        193,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jokaisesta myöhemmästä saman kierroksen aikana tapahtuneesta merkitsemisrikkeestä pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        29,
+        39,
+        "GAME_CONCEPT"
+      ],
+      [
+        82,
+        90,
+        "ROLE"
+      ],
+      [
+        91,
+        100,
+        "GAME_CONCEPT"
+      ],
+      [
+        110,
+        131,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajan pitää:\n\n    toimia sääntöjen mukaan, mukaan lukien:\n        auttaa etsimään kadonnutta kiekkoa,\n        siirtää varusteitaan pyydettäessä ja\n        kirjata tuloksia asianmukaisesti.\n    seurata oman ryhmänsä muiden pelaajien heitot, jotta voi varmistaa, että heitot ovat sääntöjen mukaisia, ja jotta voi auttaa kiekkojen paikantamisessa.",
+    "entities": [
+      [
+        96,
+        103,
+        "EQUIPMENT"
+      ],
+      [
+        225,
+        234,
+        "ROLE"
+      ],
+      [
+        235,
+        241,
+        "GAME_CONCEPT"
+      ],
+      [
+        269,
+        275,
+        "GAME_CONCEPT"
+      ],
+      [
+        321,
+        330,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelialue ei ole enää vapaa, pelaaja ei saa heittää.",
+    "entities": [
+      [
+        4,
+        12,
+        "AREA"
+      ],
+      [
+        32,
+        39,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi pyytää ryhmältään ylimääräistä aikaa WC:ssä käymiseen.",
+    "entities": [
+      [
+        49,
+        55,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heittopaikka on merkitty merkkauskiekolla, pitää kiekon irrotessa:\n\n    vähintään yhden tukipisteen koskea pelialustaa heittopaikalla, ja\n    kaikkien tukipisteiden olla merkkauskiekon takareunan takana, ja\n    kaikkien tukipisteiden olla pelialueella (IB).",
+    "entities": [
+      [
+        4,
+        16,
+        "GAME_CONCEPT"
+      ],
+      [
+        29,
+        45,
+        "EQUIPMENT"
+      ],
+      [
+        53,
+        59,
+        "EQUIPMENT"
+      ],
+      [
+        76,
+        91,
+        "CARDINAL"
+      ],
+      [
+        92,
+        103,
+        "GAME_CONCEPT"
+      ],
+      [
+        155,
+        168,
+        "GAME_CONCEPT"
+      ],
+      [
+        174,
+        188,
+        "EQUIPMENT"
+      ],
+      [
+        224,
+        237,
+        "GAME_CONCEPT"
+      ],
+      [
+        243,
+        255,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Virallinen toimitsija\n1.13 Lasten ja nuorten turvallisuus\n1.14 PDGA-liigat\n\nOsa",
+    "entities": [
+      [
+        0,
+        21,
+        "ROLE"
+      ],
+      [
+        22,
+        26,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja on suorittanut loppuun väylän, joka ei kuulu kyseisen kierroksen rataan, ja jättänyt yhden kierrokseen kuuluvan väylän pelaamatta.",
+    "entities": [
+      [
+        31,
+        37,
+        "GAME_CONCEPT"
+      ],
+      [
+        62,
+        72,
+        "GAME_CONCEPT"
+      ],
+      [
+        93,
+        98,
+        "CARDINAL"
+      ],
+      [
+        120,
+        126,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos väylälle on määritetty drop zone kadonneita kiekkoja varten, pelaaja voi valita jatkavansa drop zonelta edellisen heittopaikan sijasta.\n\nE. Mikäli ennen kilpailun päättymistä havaitaan, että kadonneeksi julistettu kiekko oli siirretty tai tarkoituksellisesti otettu haltuun ennen kadonneeksi tuomitsemista, rangaistun pelaajan tuloksesta vähennetään kaksi heittoa kyseiseltä väylältä.\n\nF.",
+    "entities": [
+      [
+        27,
+        36,
+        "AREA"
+      ],
+      [
+        65,
+        72,
+        "ROLE"
+      ],
+      [
+        95,
+        107,
+        "AREA"
+      ],
+      [
+        118,
+        130,
+        "THROW_TYPE"
+      ],
+      [
+        141,
+        143,
+        "PERSON"
+      ],
+      [
+        218,
+        224,
+        "EQUIPMENT"
+      ],
+      [
+        322,
+        330,
+        "ROLE"
+      ],
+      [
+        354,
+        359,
+        "CARDINAL"
+      ],
+      [
+        360,
+        367,
+        "THROW_TYPE"
+      ],
+      [
+        379,
+        387,
+        "GAME_CONCEPT"
+      ],
+      [
+        390,
+        392,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Kun pelaaja rikkoo tiettyjä sääntöjä ensimmäisen kerran, siitä seuraa varoitus.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        37,
+        48,
+        "ORDINAL"
+      ],
+      [
+        70,
+        78,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi valittaa varoituksista, rangaistuksista ja ryhmän ratkaisusta viralliselle toimitsijalle tai virallisen toimitsijan ratkaisusta kilpailunjohtajalle ilmoittamalla tästä ryhmälle viipymättä ja selkeästi.",
+    "entities": [
+      [
+        87,
+        100,
+        "ROLE"
+      ],
+      [
+        105,
+        127,
+        "ROLE"
+      ],
+      [
+        140,
+        159,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "E. Heitto, jonka kulkuun vaikutettiin tarkoituksellisesti, merkataan ryhmän päätöksen mukaan siihen paikkaan, jossa kiekon kulkuun vaikutettiin.",
+    "entities": [
+      [
+        0,
+        9,
+        "PERSON"
+      ],
+      [
+        116,
+        122,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Heittäjä voi pelata tältä heittopaikalta tai hylätä heiton ilman rangaistusta.",
+    "entities": [
+      [
+        26,
+        40,
+        "GAME_CONCEPT"
+      ],
+      [
+        52,
+        58,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja kieltäytyy kirjaamisesta, hänet suljetaan kilpailusta.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja tarkoituksellisesti vahingoittaa mitä tahansa radalla olevaa, hänen tulokseensa lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        101,
+        124,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekon tuomitaan olevan pelialueen ulkopuolella, pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ],
+      [
+        28,
+        51,
+        "AREA"
+      ],
+      [
+        53,
+        61,
+        "ROLE"
+      ],
+      [
+        62,
+        71,
+        "GAME_CONCEPT"
+      ],
+      [
+        81,
+        102,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "OB:n tai kahden metrin säännön vuoksi, saa pelaaja ottaa valinnaisen vapautuksen ilman lisärangaistusta.\n803.03",
+    "entities": [
+      [
+        0,
+        4,
+        "PRODUCT"
+      ],
+      [
+        9,
+        22,
+        "MEASUREMENT"
+      ],
+      [
+        43,
+        50,
+        "ROLE"
+      ],
+      [
+        105,
+        111,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Varaheitot ovat vaihtoehtoisia heittosarjoja, joilla on oma lie.",
+    "entities": [
+      [
+        60,
+        63,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Asiasanahakemisto\n\nLiite F:",
+    "entities": [
+      [
+        25,
+        27,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "text": "810 Peliin puuttuminen\n\nA.",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        24,
+        26,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Kahden metrin sääntö viittaa sääntöön 805.02.",
+    "entities": [
+      [
+        0,
+        13,
+        "MEASUREMENT"
+      ],
+      [
+        38,
+        44,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Kierroksen kokonaistulos on väylätulosten yhteistuloksen ja mahdollisten lisärangaistusten summa.",
+    "entities": [
+      [
+        11,
+        24,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Tiilinja on tiin etureuna tai kahden, tiin ulkoreunoja merkitsevän, merkin välinen linja.\n\nB.",
+    "entities": [
+      [
+        0,
+        8,
+        "PERSON"
+      ],
+      [
+        30,
+        36,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Kaikki kilpailumielessä tehdyt yritykset muuttaa heittopaikka lasketaan heitoiksi, ellei sitä mitätöidä sääntöjen mukaisesti.",
+    "entities": [
+      [
+        49,
+        61,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "802.06 Heittopaikan merkitseminen\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        35,
+        37,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Määrätty reitti rajoittaa heiton sallittua reittiä.",
+    "entities": [
+      [
+        0,
+        15,
+        "AREA"
+      ],
+      [
+        26,
+        32,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Toisen pelaajan ei tarvitse vahvistaa huomautusta.",
+    "entities": [
+      [
+        7,
+        15,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos ryhmän kaikki pelaajat ovat yhtä mieltä siitä, että tulos on kirjattu väärin, tuloksen voi korjata ennen tuloskortin tai sähköisen tuloksen palauttamista.",
+    "entities": [
+      [
+        18,
+        26,
+        "ROLE"
+      ],
+      [
+        56,
+        61,
+        "GAME_CONCEPT"
+      ],
+      [
+        82,
+        90,
+        "GAME_CONCEPT"
+      ],
+      [
+        109,
+        120,
+        "EQUIPMENT"
+      ],
+      [
+        135,
+        143,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "802 Heittäminen\n802.01",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        16,
+        22,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Hylätty pelaaja ei saa enää kilpailla tapahtumassa ja menettää oikeutensa rahapalkintoihin tai tavarapalkintoihin.",
+    "entities": [
+      [
+        8,
+        15,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "805.03 Kadonnut kiekko (lost disc)\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        7,
+        22,
+        "GAME_CONCEPT"
+      ],
+      [
+        24,
+        33,
+        "GAME_CONCEPT"
+      ],
+      [
+        36,
+        38,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Hylättyä heittoa ei lasketa.\n\nF.",
+    "entities": [
+      [
+        9,
+        16,
+        "THROW_TYPE"
+      ],
+      [
+        30,
+        32,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajan on osoitettava pysyvänsä tasapainossa merkkauskiekon takana ennen kuin lähestyy väylämaalia putin jälkeen.",
+    "entities": [
+      [
+        47,
+        61,
+        "EQUIPMENT"
+      ],
+      [
+        101,
+        106,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "803.02 Vapautus haitasta\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        26,
+        28,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "C. Kohdemaaliin pelattava väylä on suoritettu loppuun, kun pelaaja irrottaa kiekosta ja kiekko osuu kohdemaalin kohdealueeseen.",
+    "entities": [
+      [
+        0,
+        15,
+        "PERSON"
+      ],
+      [
+        26,
+        31,
+        "GAME_CONCEPT"
+      ],
+      [
+        59,
+        66,
+        "ROLE"
+      ],
+      [
+        88,
+        94,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Frisbeegolfradat on tavallisesti suunniteltu vaihtelevaan metsäiseen maastoon, jonka luonnolliset esteet rajoittavat kiekkojen lentoratoja.",
+    "entities": [
+      [
+        0,
+        16,
+        "PRODUCT"
+      ],
+      [
+        117,
+        126,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Spotteri on kilpailunjohtajan tiettyyn avustavaan tehtävään nimeämä toimitsija, jota kilpailunjohtaja ei ole nimennyt viralliseksi toimitsijaksi.",
+    "entities": [
+      [
+        0,
+        8,
+        "PRODUCT"
+      ],
+      [
+        12,
+        29,
+        "ROLE"
+      ],
+      [
+        68,
+        78,
+        "ROLE"
+      ],
+      [
+        85,
+        101,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Väärä väylä.",
+    "entities": [
+      [
+        6,
+        11,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "813.02 Sääntöjen vastainen apuväline\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        38,
+        40,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Kuka tahansa ryhmän pelaajista tai virallinen toimitsija voi aloittaa kolmen minuutin ajanoton.",
+    "entities": [
+      [
+        35,
+        56,
+        "ROLE"
+      ],
+      [
+        70,
+        85,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos virheellisen heiton jälkeen ei ole vielä heitetty jatkoheittoa, heittoa ei huomioida, pelaaja jatkaa oikealta heittopaikalta, ja pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        17,
+        23,
+        "THROW_TYPE"
+      ],
+      [
+        68,
+        75,
+        "THROW_TYPE"
+      ],
+      [
+        90,
+        97,
+        "ROLE"
+      ],
+      [
+        114,
+        128,
+        "GAME_CONCEPT"
+      ],
+      [
+        133,
+        141,
+        "ROLE"
+      ],
+      [
+        142,
+        151,
+        "GAME_CONCEPT"
+      ],
+      [
+        161,
+        182,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "806 Määritellyt alueet\n806.01 Puttialue\n\nA. Mikä tahansa heitto enintään 10 metrin etäisyydellä väylämaalista on putti.",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        23,
+        29,
+        "RULE_REF"
+      ],
+      [
+        41,
+        43,
+        "PERSON"
+      ],
+      [
+        57,
+        63,
+        "THROW_TYPE"
+      ],
+      [
+        73,
+        82,
+        "MEASUREMENT"
+      ],
+      [
+        113,
+        118,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Kaikkien pelaajien, heittäjää lukuun ottamatta, on osallistuttava ensimmäiseen äänestykseen.",
+    "entities": [
+      [
+        9,
+        18,
+        "ROLE"
+      ],
+      [
+        66,
+        78,
+        "ORDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "806.05 Rangaistusalue (hazard)\n\nA. Rangaistusalue on kilpailunjohtajan määrittämä alue, jonne päätyneestä heitosta pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        7,
+        21,
+        "AREA"
+      ],
+      [
+        23,
+        29,
+        "AREA"
+      ],
+      [
+        35,
+        49,
+        "AREA"
+      ],
+      [
+        53,
+        70,
+        "ROLE"
+      ],
+      [
+        115,
+        123,
+        "ROLE"
+      ],
+      [
+        124,
+        133,
+        "GAME_CONCEPT"
+      ],
+      [
+        143,
+        164,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Tasatulosten ratkaisu\n1.10 Palkintojen jakaminen\n1.11 Sääntökoe (Certified Official Exam)\n1.12",
+    "entities": [
+      [
+        22,
+        26,
+        "CARDINAL"
+      ],
+      [
+        49,
+        53,
+        "DATE"
+      ],
+      [
+        65,
+        88,
+        "ORG"
+      ],
+      [
+        90,
+        94,
+        "DATE"
+      ]
+    ]
+  },
+  {
+    "text": "PDGA-liigan johtaja on liigan kilpailunjohtaja.",
+    "entities": [
+      [
+        30,
+        46,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja jatkaa peliä edelliseltä heittopaikalta.",
+    "entities": [
+      [
+        33,
+        47,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Virallisen toimitsijan tekemää huomautusta ei tarvitse vahvistaa ja se kumoaa ryhmän päätöksen.",
+    "entities": [
+      [
+        0,
+        22,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Kun kiekko on tuomittu kadonneeksi, tuomio pysyy, vaikka kiekko löytyisi.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ],
+      [
+        57,
+        63,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "802.05 Heittopaikka (lie)\n\nA. Heittopaikka (lie) on se kohta pelialustalla, jolta pelaaja ottaa heittoasennon.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        7,
+        25,
+        "GAME_CONCEPT"
+      ],
+      [
+        30,
+        48,
+        "GAME_CONCEPT"
+      ],
+      [
+        61,
+        74,
+        "AREA"
+      ],
+      [
+        82,
+        89,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Myynti kilpailuissa\n3.08 Kilpailunjohtajan oikeudet ja vastuut\n\nOsa 4: Majorit ja Elite Series -kilpailut",
+    "entities": [
+      [
+        68,
+        70,
+        "ORDINAL"
+      ],
+      [
+        82,
+        94,
+        "EVENT"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöjen vastaista kiekkoa kierroksen aikana heittävän pelaajan tulokseen lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        20,
+        27,
+        "EQUIPMENT"
+      ],
+      [
+        28,
+        38,
+        "GAME_CONCEPT"
+      ],
+      [
+        56,
+        64,
+        "ROLE"
+      ],
+      [
+        65,
+        74,
+        "GAME_CONCEPT"
+      ],
+      [
+        84,
+        107,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos virallinen toimitsija pelaa itse, hän ei voi tehdä virallisen toimitsijan ominaisuudessa sääntötulkintoja samassa luokassa pelaavien pelistä.",
+    "entities": [
+      [
+        4,
+        25,
+        "ROLE"
+      ],
+      [
+        55,
+        77,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "808 Tulosten kirjaaminen\n\nA.",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        26,
+        28,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Uusi heittopaikka tulee merkitä minillä.",
+    "entities": [
+      [
+        5,
+        17,
+        "GAME_CONCEPT"
+      ],
+      [
+        32,
+        39,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Tällaisia toimintoja ovat muun muassa:\n\n        heittopaikan merkitseminen minillä;\n        tukipisteen asettaminen heittopaikalle;\n        heittoon valmistautuva rutiini;\n        etäisyysmittarin käyttäminen;\n        tuulen tarkistaminen;\n        irrallisten haittojen siivoaminen;\n        alustan ja pidon testaaminen.",
+    "entities": [
+      [
+        48,
+        60,
+        "THROW_TYPE"
+      ],
+      [
+        75,
+        82,
+        "EQUIPMENT"
+      ],
+      [
+        92,
+        103,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Esimerkiksi, jos hän on heittänyt:\n         avausheittonsa tiialueelta, joka ei ole kyseisen väylän määrätty tiialue; tai\n        heittopaikalta, joka ei ole edellisen heiton määräämä; tai\n        pelialueen ulkopuolelta, kuin heittopaikka olisi ollut pelialueella; tai\n        heittopaikalta, joka oli virheellisesti mandon kiertäneen heiton paikka, tai\n        vapautusalueelta, kuin heittopaikka ei olisi ollut vapautusalueella.",
+    "entities": [
+      [
+        44,
+        58,
+        "THROW_TYPE"
+      ],
+      [
+        59,
+        70,
+        "AREA"
+      ],
+      [
+        93,
+        99,
+        "GAME_CONCEPT"
+      ],
+      [
+        109,
+        116,
+        "AREA"
+      ],
+      [
+        130,
+        144,
+        "GAME_CONCEPT"
+      ],
+      [
+        168,
+        174,
+        "THROW_TYPE"
+      ],
+      [
+        197,
+        207,
+        "AREA"
+      ],
+      [
+        227,
+        239,
+        "GAME_CONCEPT"
+      ],
+      [
+        252,
+        264,
+        "AREA"
+      ],
+      [
+        278,
+        292,
+        "GAME_CONCEPT"
+      ],
+      [
+        318,
+        324,
+        "PERSON"
+      ],
+      [
+        336,
+        342,
+        "THROW_TYPE"
+      ],
+      [
+        386,
+        398,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos rangaistusheittoja seuraisi yhtä monta, tuomitaan sen säännön mukaan, jota rikottiin ensin.\n\nK.",
+    "entities": [
+      [
+        4,
+        22,
+        "PENALTY"
+      ],
+      [
+        32,
+        36,
+        "CARDINAL"
+      ],
+      [
+        97,
+        99,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heittäjä liikuttaa kiekkoa ennen kuin on ratkaistu, onko kiekko rangaistusalueella, kiekon tuomitaan olleen rangaistusalueella.\n807 Väylän pelaaminen loppuun\n\nA.",
+    "entities": [
+      [
+        4,
+        12,
+        "ROLE"
+      ],
+      [
+        23,
+        30,
+        "EQUIPMENT"
+      ],
+      [
+        61,
+        67,
+        "EQUIPMENT"
+      ],
+      [
+        68,
+        86,
+        "AREA"
+      ],
+      [
+        88,
+        94,
+        "EQUIPMENT"
+      ],
+      [
+        112,
+        130,
+        "AREA"
+      ],
+      [
+        163,
+        165,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "C. Jos virheellinen peli havaitaan sen jälkeen, kun pelaaja on palauttanut tuloskorttinsa tai sähköisen tuloksensa, pelaajan tulokseen lisätään rangaistusheittoja kyseisen virheellisen pelin mukaisesti.",
+    "entities": [
+      [
+        7,
+        24,
+        "GAME_CONCEPT"
+      ],
+      [
+        52,
+        59,
+        "ROLE"
+      ],
+      [
+        116,
+        124,
+        "ROLE"
+      ],
+      [
+        125,
+        134,
+        "GAME_CONCEPT"
+      ],
+      [
+        144,
+        162,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Eli pelaaja ei saa:\n        huutaa (lukuun ottamatta varoittamista, jos on riski, että kiekko voi osua),\n        kiroilla,\n        lyödä, potkia tai paiskoa puiston, radan tai pelaajien välineitä,\n        liikkua tai puhua, kun toinen pelaaja heittää, tai\n        siirtyä vuorossa olevan pelaajan etupuolelle.\n    jättää varusteitaan paikkaan, jossa ne voivat häiritä pelaajia tai olla heitettävän kiekon tiellä\n    roskata, mukaan lukien jättää tupakantumppeja\n    antaa polttamansa tupakan savun häiritä toista pelaajaa.\n\nB.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        87,
+        93,
+        "EQUIPMENT"
+      ],
+      [
+        176,
+        185,
+        "ROLE"
+      ],
+      [
+        228,
+        234,
+        "ORDINAL"
+      ],
+      [
+        235,
+        242,
+        "ROLE"
+      ],
+      [
+        288,
+        296,
+        "ROLE"
+      ],
+      [
+        398,
+        404,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle ei lisätä rangaistusheittoja, jos joku muu hänen ryhmästään palauttaa virheellisen tuloskortin.\n\n809",
+    "entities": [
+      [
+        21,
+        39,
+        "PENALTY"
+      ],
+      [
+        94,
+        105,
+        "EQUIPMENT"
+      ],
+      [
+        108,
+        111,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelialusta päättyy, pelilinja jatkuu samalla janalla lähimmällä pelialustalla.",
+    "entities": [
+      [
+        4,
+        14,
+        "AREA"
+      ],
+      [
+        24,
+        33,
+        "GAME_CONCEPT"
+      ],
+      [
+        68,
+        81,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "803 Haitat ja vapautus\n803.01",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        23,
+        29,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "H. Rangaistusheitto on ylimääräinen heitto, joka merkitään pelaajalle sääntörikkeen tai heittopaikan siirron vuoksi kyseisen säännön mukaisesti.",
+    "entities": [
+      [
+        0,
+        19,
+        "PERSON"
+      ],
+      [
+        36,
+        42,
+        "THROW_TYPE"
+      ],
+      [
+        59,
+        69,
+        "ROLE"
+      ],
+      [
+        88,
+        100,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaajan ilmoittamasta tuloksesta on erimielisyyttä, ryhmän on tarkasteltava väylää uudelleen ja pyrittävä päätymään oikeaan tulokseen.",
+    "entities": [
+      [
+        4,
+        12,
+        "ROLE"
+      ],
+      [
+        129,
+        138,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos ryhmän tuomio kumotaan, virallinen toimitsija voi korjata pelaajan tuloksen oikean tulkinnan mukaiseksi.",
+    "entities": [
+      [
+        28,
+        49,
+        "ROLE"
+      ],
+      [
+        62,
+        70,
+        "ROLE"
+      ],
+      [
+        71,
+        79,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi saada vapautuksen seuraavista haitoista: haitalliset hyönteiset tai eläimet, tai muut kilpailunjohtajan määrittelemät haitat.",
+    "entities": [
+      [
+        98,
+        115,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kilpailunjohtaja julistaa kilpailussa käytettävän pimeällä tai lumessa pelaamisen sääntöjä, pelaajat saavat lisätä kiekkoihin materiaalia tai laitteita, jotka auttavat kiekkojen löytämisessä.",
+    "entities": [
+      [
+        4,
+        20,
+        "ROLE"
+      ],
+      [
+        96,
+        104,
+        "ROLE"
+      ],
+      [
+        172,
+        181,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekko pysähtyi muualle, sitä ei tarvitse palauttaa alkuperäiseen paikkaansa, vaan sen paikka määräytyy sen mukaan mihin se ryhmän mukaan pysähtyi.\n\nB.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Osallistumisen varmistus\n1.05",
+    "entities": [
+      [
+        25,
+        29,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heittäjä liikuttaa kiekkoa ennen kuin on ratkaistu, onko kiekko pelialueella, kiekon tuomitaan olleen pelialueen ulkopuolella.",
+    "entities": [
+      [
+        4,
+        12,
+        "ROLE"
+      ],
+      [
+        23,
+        30,
+        "EQUIPMENT"
+      ],
+      [
+        61,
+        67,
+        "EQUIPMENT"
+      ],
+      [
+        68,
+        80,
+        "AREA"
+      ],
+      [
+        82,
+        88,
+        "EQUIPMENT"
+      ],
+      [
+        106,
+        129,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Hylkäys tarkoittaa pelaajan sulkemista kilpailusta.",
+    "entities": [
+      [
+        19,
+        27,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "802.03 Liiallinen ajankäyttö\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        30,
+        32,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "809.03 Harjoitusheitto (Practice Throw)\n\n810 Peliin puuttuminen\n\n811 Virheellinen peli\n\n812",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        24,
+        38,
+        "THROW_TYPE"
+      ],
+      [
+        41,
+        44,
+        "CARDINAL"
+      ],
+      [
+        65,
+        68,
+        "CARDINAL"
+      ],
+      [
+        69,
+        86,
+        "GAME_CONCEPT"
+      ],
+      [
+        88,
+        91,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Avausheittojärjestys myöhemmillä väylillä määräytyy edellisen väylän tulosten perusteella siten, että edellisellä väylällä parhaan tuloksen saanut heittää ensin.",
+    "entities": [
+      [
+        62,
+        68,
+        "GAME_CONCEPT"
+      ],
+      [
+        114,
+        122,
+        "GAME_CONCEPT"
+      ],
+      [
+        131,
+        139,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelialueen ulkopuolinen alue (OB) on kilpailunjohtajan määrittelemä alue, josta ei saa heittää ja jossa ei saa olla tukipisteitä heitettäessä.",
+    "entities": [
+      [
+        0,
+        28,
+        "AREA"
+      ],
+      [
+        30,
+        32,
+        "AREA"
+      ],
+      [
+        37,
+        54,
+        "ROLE"
+      ],
+      [
+        116,
+        128,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja, joka rikkoo sääntöä 802.07 A tai 802.07 B on tehnyt heittoasentovirheen ja hänen tulokseensa lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        29,
+        35,
+        "RULE_REF"
+      ],
+      [
+        42,
+        48,
+        "RULE_REF"
+      ],
+      [
+        111,
+        132,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelialueen rajaviiva (OB-viiva) itsessään on pelialueen ulkopuolista aluetta.",
+    "entities": [
+      [
+        45,
+        55,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Ensimmäisestä liiallisesta ajankäytöstä on pelaajalle annettava varoitus.",
+    "entities": [
+      [
+        0,
+        13,
+        "ORDINAL"
+      ],
+      [
+        43,
+        53,
+        "ROLE"
+      ],
+      [
+        64,
+        72,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle lisätään yksi rangaistusheitto, jos hän siirtää radan haittaa muussa kuin edellä sallitussa tapauksessa.",
+    "entities": [
+      [
+        20,
+        41,
+        "PENALTY"
+      ],
+      [
+        92,
+        102,
+        "LAW"
+      ]
+    ]
+  },
+  {
+    "text": "Hazard ei vaikuta heittopaikkaan, vaan peliä jatketaan normaalisti kiekon paikasta.",
+    "entities": [
+      [
+        0,
+        6,
+        "PERSON"
+      ],
+      [
+        67,
+        73,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Varaheittojen sarjaa jatketaan, kunnes väylä on pelattu loppuun tai sääntötuomio ratkaisee, mikä heittosarja otetaan käyttöön.",
+    "entities": [
+      [
+        39,
+        44,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Ylimääräisellä väylällä heitetyt heitot mitätöidään.",
+    "entities": [
+      [
+        15,
+        23,
+        "GAME_CONCEPT"
+      ],
+      [
+        33,
+        39,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jokaisen pelaajan tulee varmistaa ryhmän kanssa tulosten yhtenevyys ja palauttaa/lähettää tuloskortti 30 minuutin kuluessa siitä, kun hänen ryhmänsä on päättänyt kierroksensa.",
+    "entities": [
+      [
+        9,
+        17,
+        "ROLE"
+      ],
+      [
+        90,
+        101,
+        "EQUIPMENT"
+      ],
+      [
+        102,
+        113,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Tahallinen väylän pelaamatta jättäminen katsotaan kilpailun keskeyttämiseksi.",
+    "entities": [
+      [
+        11,
+        17,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Spotterin tulkinnasta heitetty heittojen sarja mitätöidään.",
+    "entities": [
+      [
+        0,
+        9,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "text": "Virheellinen peli on tapahtunut, jos pelaaja ei suorita jokaista radan väylää määrätysti ja oikeassa järjestyksessä tai on heittänyt minkä tahansa heiton väärältä heittopaikalta.",
+    "entities": [
+      [
+        0,
+        17,
+        "GAME_CONCEPT"
+      ],
+      [
+        37,
+        44,
+        "ROLE"
+      ],
+      [
+        147,
+        153,
+        "THROW_TYPE"
+      ],
+      [
+        163,
+        177,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Heittoasento\n\n803",
+    "entities": [
+      [
+        14,
+        17,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Asentovirhe tai harjoitusheitto ei ole virheellinen peli.",
+    "entities": [
+      [
+        16,
+        31,
+        "THROW_TYPE"
+      ],
+      [
+        39,
+        56,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "805 Määritellyt kiekon paikat",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        16,
+        22,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Välineet\n813.01 Sääntöjen vastainen kiekko\n\nA.",
+    "entities": [
+      [
+        9,
+        15,
+        "RULE_REF"
+      ],
+      [
+        36,
+        42,
+        "EQUIPMENT"
+      ],
+      [
+        44,
+        46,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heittäjä liikuttaa kiekkoa ennen kuin on ratkaistu onko se yli kahden metrin korkeudella, kiekon tuomitaan olleen yli kahden metrin korkeudella.",
+    "entities": [
+      [
+        4,
+        12,
+        "ROLE"
+      ],
+      [
+        23,
+        30,
+        "EQUIPMENT"
+      ],
+      [
+        67,
+        80,
+        "MEASUREMENT"
+      ],
+      [
+        94,
+        100,
+        "EQUIPMENT"
+      ],
+      [
+        122,
+        135,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Väylän pelaaminen loppuun\n\n808",
+    "entities": [
+      [
+        27,
+        30,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "C. Sallittu heittoaika:\n\n        Tiialueelta (802.04), drop zonelta (802.05.C) tai 20 metrin säteellä kohteesta heittäessä pelaajalla on 30 sekuntia aikaa heittää.",
+    "entities": [
+      [
+        0,
+        11,
+        "PERSON"
+      ],
+      [
+        46,
+        52,
+        "RULE_REF"
+      ],
+      [
+        55,
+        67,
+        "AREA"
+      ],
+      [
+        69,
+        77,
+        "RULE_REF"
+      ],
+      [
+        83,
+        92,
+        "MEASUREMENT"
+      ],
+      [
+        137,
+        148,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Poissa oleva pelaaja.",
+    "entities": [
+      [
+        13,
+        20,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Aika alkaa juosta, kun:\n\n    edellinen pelaaja on heittänyt; ja\n    pelaaja on seuraavana heittojärjestyksessä; ja\n    pelaaja on määrittänyt heittopaikan sijainnin; ja\n    pelaaja on aloittanut vuoronsa; ja\n    pelialue on vapaa.",
+    "entities": [
+      [
+        39,
+        46,
+        "ROLE"
+      ],
+      [
+        68,
+        75,
+        "ROLE"
+      ],
+      [
+        119,
+        126,
+        "ROLE"
+      ],
+      [
+        142,
+        154,
+        "THROW_TYPE"
+      ],
+      [
+        173,
+        180,
+        "ROLE"
+      ],
+      [
+        212,
+        220,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöjen vastainen apuväline\n\nLiite A: Reikäpelin säännöt\n\nA.01",
+    "entities": [
+      [
+        60,
+        64,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "C. Varaheittoja voi heittää vain seuraavissa tilanteissa:\n\n    Kun on epäselvää tai erimielisyyttä siitä, miten sääntöjen mukaan edetään; tai\n    Kun heittäjä aikoo valittaa tuomiosta; tai\n    Kun kaikki seuraavat ehdot täyttyvät:\n        kiekon statusta ei tiedetä;\n        kiekko saattaa olla kadoksissa tai OB-alueella tai pakollisella vapautusalueella;\n        varaheitolla vältetään taaksepäin palaaminen.",
+    "entities": [
+      [
+        150,
+        158,
+        "ROLE"
+      ],
+      [
+        239,
+        245,
+        "EQUIPMENT"
+      ],
+      [
+        275,
+        281,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Käyttäytyminen\n\n813",
+    "entities": [
+      [
+        16,
+        19,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "C. Jos pelaajan heittämä kiekko läpäisee tämän tason edes osittain, pelaajalle lisätään yksi rangaistusheitto, ja hän heittää seuraavan heittonsa joko mandolle määritellyltä drop zonelta tai jos drop zonea ei ole määritelty, edelliseltä heittopaikalta.\n\nD.",
+    "entities": [
+      [
+        7,
+        15,
+        "ROLE"
+      ],
+      [
+        25,
+        31,
+        "EQUIPMENT"
+      ],
+      [
+        68,
+        78,
+        "ROLE"
+      ],
+      [
+        88,
+        109,
+        "PENALTY"
+      ],
+      [
+        174,
+        186,
+        "AREA"
+      ],
+      [
+        195,
+        205,
+        "PRODUCT"
+      ],
+      [
+        237,
+        251,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Mini on pienikokoinen kiekko, jota ei käytetä pelaamiseen ja joka täyttää PDGA:n tekniset minikiekon vaatimukset.",
+    "entities": [
+      [
+        22,
+        28,
+        "EQUIPMENT"
+      ],
+      [
+        74,
+        80,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "text": "Ensimmäisen pelattavan väylän avausheitoissa heittojärjestys on tuloskortin tai -korttien osoittama järjestys.",
+    "entities": [
+      [
+        0,
+        11,
+        "ORDINAL"
+      ],
+      [
+        23,
+        29,
+        "GAME_CONCEPT"
+      ],
+      [
+        30,
+        44,
+        "THROW_TYPE"
+      ],
+      [
+        64,
+        75,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelin henki\n\nFrisbeegolfaajan huoneentaulu\n\nOsa 1: Kilpailukäytännöt\n\n1.01",
+    "entities": [
+      [
+        48,
+        49,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "801.02 Sääntöjen valvonta\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        27,
+        29,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Avausheitto\n802.05 Heittopaikka (lie)\n802.06 Heittopaikan merkitseminen\n802.07",
+    "entities": [
+      [
+        0,
+        11,
+        "ORG"
+      ],
+      [
+        12,
+        18,
+        "RULE_REF"
+      ],
+      [
+        19,
+        37,
+        "GAME_CONCEPT"
+      ],
+      [
+        38,
+        44,
+        "RULE_REF"
+      ],
+      [
+        72,
+        78,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "805.01 Kiekon paikan määräytyminen\n805.02 Kiekko yli kahden metrin korkeudessa\n805.03",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        35,
+        41,
+        "RULE_REF"
+      ],
+      [
+        53,
+        66,
+        "MEASUREMENT"
+      ],
+      [
+        79,
+        85,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja jättää tahallisesti väylän suorittamatta loppuun, hänen katsotaan keskeyttäneen kilpailun.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        32,
+        38,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekko jää paikalleen pelialustan yläpuolelle, sen paikka on pelialustalla kohtisuoraan kiekon alapuolella.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ],
+      [
+        65,
+        78,
+        "AREA"
+      ],
+      [
+        92,
+        98,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "812 Käyttäytyminen\n\nA.",
+    "entities": [
+      [
+        0,
+        3,
+        "PRODUCT"
+      ],
+      [
+        20,
+        22,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja puuttuu edelleen 30 sekunnin jälkeen, hänet katsotaan poissa olevaksi pelaajaksi ja hänelle merkitään väylältä tulokseksi par+4 (väylän par ja lisätään neljä rangaistusheittoa).",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        29,
+        40,
+        "TIME"
+      ],
+      [
+        114,
+        122,
+        "GAME_CONCEPT"
+      ],
+      [
+        123,
+        133,
+        "GAME_CONCEPT"
+      ],
+      [
+        141,
+        147,
+        "GAME_CONCEPT"
+      ],
+      [
+        148,
+        151,
+        "GAME_CONCEPT"
+      ],
+      [
+        164,
+        187,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Drop zone on kilpailunjohtajan määrittelemä paikka, josta peliä jatketaan tietyissä määritellyissä tilanteissa.",
+    "entities": [
+      [
+        0,
+        9,
+        "AREA"
+      ],
+      [
+        13,
+        30,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Kilpailun virallinen toimitsija on kilpailunjohtajan erikseen nimeämä henkilö, jolla on oikeus tehdä sääntötulkintoihin liittyviä päätöksiä pelin aikana.",
+    "entities": [
+      [
+        10,
+        31,
+        "ROLE"
+      ],
+      [
+        35,
+        52,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Uusintaheitto on ylimääräinen heitto samalta heittopaikalta, joka lasketaan alkuperäisen heiton sijasta.",
+    "entities": [
+      [
+        30,
+        36,
+        "THROW_TYPE"
+      ],
+      [
+        45,
+        59,
+        "GAME_CONCEPT"
+      ],
+      [
+        89,
+        95,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja ei palaa kohtuullisessa ajassa, hänet katsotaan poissa olevaksi ja hänelle merkitään väylältä tulokseksi väylän par-lukema + 4 heittoa.\n\nI.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        97,
+        105,
+        "GAME_CONCEPT"
+      ],
+      [
+        106,
+        116,
+        "GAME_CONCEPT"
+      ],
+      [
+        117,
+        123,
+        "GAME_CONCEPT"
+      ],
+      [
+        124,
+        136,
+        "PRODUCT"
+      ],
+      [
+        137,
+        138,
+        "CARDINAL"
+      ],
+      [
+        139,
+        146,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöratkaisusta valittaminen\n\n802",
+    "entities": [
+      [
+        32,
+        35,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle, joka ei palauta tuloskorttiaan ajoissa, lisätään kaksi rangaistusheittoa.\n\nG.",
+    "entities": [
+      [
+        61,
+        84,
+        "PENALTY"
+      ],
+      [
+        87,
+        89,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Pelikiekkojen pitää olla PDGA-hyväksyttyjä ja niiden on noudatettava kaikkia PDGA:n teknisiä standardeja (Official PDGA Technical Standards Document).",
+    "entities": [
+      [
+        77,
+        83,
+        "ORG"
+      ],
+      [
+        106,
+        148,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "text": "Kuka tahansa asianomainen pelaaja tai virallinen toimitsija voi varoittaa tai vahvistaa käytösrikkeen.",
+    "entities": [
+      [
+        26,
+        33,
+        "ROLE"
+      ],
+      [
+        38,
+        59,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajan seuraava heittopaikka on joku seuraavista:\n\n    Edellinen heittopaikka.",
+    "entities": [
+      [
+        18,
+        30,
+        "GAME_CONCEPT"
+      ],
+      [
+        67,
+        79,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "801 Sääntöjen noudattaminen\n801.01 Reiluuden periaate\n\nA.",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        28,
+        34,
+        "RULE_REF"
+      ],
+      [
+        55,
+        57,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Reilun päätöksen löytää usein käytämällä päätöksenteon apuna lähintä olemassa olevaa sääntöä tai sen henkeä.",
+    "entities": [
+      [
+        0,
+        6,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöjen valvonta\n801.03",
+    "entities": [
+      [
+        19,
+        25,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Drop zone merkitään ja sieltä pelataan tiialuetta tai heittopaikkaa vastaavalla tavalla.",
+    "entities": [
+      [
+        0,
+        9,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Heittopaikan merkitsemisen jälkeen pelaaja saa ottaa valinnaisen vapautuksen ilman lisärangaistusta, eli merkitä uuden heittopaikan, joka on kauempana korista ja pelilinjalla.",
+    "entities": [
+      [
+        35,
+        42,
+        "ROLE"
+      ],
+      [
+        119,
+        131,
+        "THROW_TYPE"
+      ],
+      [
+        151,
+        158,
+        "EQUIPMENT"
+      ],
+      [
+        162,
+        174,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja on aloittanut pelaamisen väylällä tai ryhmässä, joka on eri kuin johon hänet on määrätty.",
+    "entities": [
+      [
+        33,
+        41,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajan heittäessä merkitsemätöntä kiekkoa ensimmäisen kerran hänelle annetaan varoitus.",
+    "entities": [
+      [
+        36,
+        43,
+        "EQUIPMENT"
+      ],
+      [
+        44,
+        55,
+        "ORDINAL"
+      ],
+      [
+        80,
+        88,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajan on valittava sellainen heittoasento, joka liikuttaa vähiten mitä tahansa radan pysyvää ja olennaista haittaa.",
+    "entities": [
+      [
+        32,
+        44,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Määrätyt reitit ja kierrettävät kohteet (mandot)\n\nA.",
+    "entities": [
+      [
+        0,
+        15,
+        "AREA"
+      ],
+      [
+        41,
+        47,
+        "AREA"
+      ],
+      [
+        50,
+        52,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Kiekon paikka on pelialustalla kohtisuoraan kiekon alapuolella.",
+    "entities": [
+      [
+        17,
+        30,
+        "AREA"
+      ],
+      [
+        44,
+        50,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "C. Jos pelaaja siirtää heittopaikkaa muutoin kuin säännön mahdollistamana, hän heittää väärältä heittopaikalta virheelliseen pelin säännön 811.F mukaisesti.\n\nD.",
+    "entities": [
+      [
+        0,
+        2,
+        "PERSON"
+      ],
+      [
+        7,
+        14,
+        "ROLE"
+      ],
+      [
+        96,
+        110,
+        "GAME_CONCEPT"
+      ],
+      [
+        139,
+        144,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "Jokaisen pelaajan vastuulla on pelata rata oikein.",
+    "entities": [
+      [
+        9,
+        17,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Siirretty kiekko pitää palauttaa paikalleen heiton jälkeen.",
+    "entities": [
+      [
+        10,
+        16,
+        "EQUIPMENT"
+      ],
+      [
+        44,
+        50,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kahden metrin säännön ollessa voimassa kiekko jää paikalleen yli kahden metrin korkeuteen pelialueella (IB) (mitattuna kiekon alimmasta kohdasta kohtisuoraan pelialustaan sen alapuolella), pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        4,
+        17,
+        "MEASUREMENT"
+      ],
+      [
+        43,
+        49,
+        "EQUIPMENT"
+      ],
+      [
+        69,
+        82,
+        "MEASUREMENT"
+      ],
+      [
+        94,
+        106,
+        "AREA"
+      ],
+      [
+        123,
+        129,
+        "EQUIPMENT"
+      ],
+      [
+        193,
+        201,
+        "ROLE"
+      ],
+      [
+        202,
+        211,
+        "GAME_CONCEPT"
+      ],
+      [
+        221,
+        242,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos on epäselvää, onko pinta pelialusta, virallinen toimitsija tai kilpailunjohtaja tekee päätöksen.\n\nB.",
+    "entities": [
+      [
+        29,
+        39,
+        "AREA"
+      ],
+      [
+        41,
+        62,
+        "ROLE"
+      ],
+      [
+        67,
+        83,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos haitta estää pelaajaa ottamasta sääntöjen mukaista heittoasentoa merkkauskiekon takana, tai estää pelialustan ylä- tai alapuolella olevan heittopaikan merkitsemisen, pelaajan pitää merkitä uusi heittopaikka välittömästi haitan taakse pelilinjalla.",
+    "entities": [
+      [
+        69,
+        83,
+        "EQUIPMENT"
+      ],
+      [
+        142,
+        154,
+        "GAME_CONCEPT"
+      ],
+      [
+        170,
+        178,
+        "ROLE"
+      ],
+      [
+        198,
+        210,
+        "GAME_CONCEPT"
+      ],
+      [
+        238,
+        250,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntökirja ja kilpailuopas\n\nProfessional Disc Golf Association\ntammikuu 2026\n\nVuodelle 2026 tulleet muutokset uutisessa.",
+    "entities": [
+      [
+        29,
+        63,
+        "ORG"
+      ],
+      [
+        64,
+        77,
+        "DATE"
+      ],
+      [
+        79,
+        92,
+        "DATE"
+      ]
+    ]
+  },
+  {
+    "text": "Varaheitot, jotka eivät täytä 809.02:n vaatimuksia, ovat harjoitusheittoja (ks. 809.03).",
+    "entities": [
+      [
+        30,
+        38,
+        "PRODUCT"
+      ],
+      [
+        80,
+        86,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jos virallista toimitsijaa ei ole välittömästi saatavilla, pelaaja voi heittää varaheittojen sarjan (809.02) ja myöhemmin valittaa tuomiosta viralliselle toimitsijalle.",
+    "entities": [
+      [
+        59,
+        66,
+        "ROLE"
+      ],
+      [
+        79,
+        92,
+        "THROW_TYPE"
+      ],
+      [
+        101,
+        107,
+        "RULE_REF"
+      ],
+      [
+        154,
+        167,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Toisen pelaajan tekemän huomautuksen voi vahvistaa samalla tavalla ilmoittamalla koko ryhmälle.",
+    "entities": [
+      [
+        7,
+        15,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Puuttuva pelaaja.",
+    "entities": [
+      [
+        9,
+        16,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Ensimmäisestä heittopaikanmerkitsemisrikkeestä annetaan pelaajalle varoitus.",
+    "entities": [
+      [
+        0,
+        13,
+        "ORDINAL"
+      ],
+      [
+        56,
+        66,
+        "ROLE"
+      ],
+      [
+        67,
+        75,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos toinen pelaaja tai virallinen toimitsija epäilee välineen sääntöjenmukaisuutta, sitä pidetään sääntöjen vastaisena, ellei kilpailunjohtaja sitä erikseen hyväksy.",
+    "entities": [
+      [
+        4,
+        10,
+        "ORDINAL"
+      ],
+      [
+        11,
+        18,
+        "ROLE"
+      ],
+      [
+        23,
+        44,
+        "ROLE"
+      ],
+      [
+        126,
+        142,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja on pelannut väylän tai väyliä loppuun väärässä järjestyksessä.",
+    "entities": [
+      [
+        20,
+        26,
+        "GAME_CONCEPT"
+      ],
+      [
+        31,
+        37,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Kilpailunjohtaja voi antaa pelaajille lisäksi seuraavat mahdollisuudet:\n    OB:lle määritelty drop zone.",
+    "entities": [
+      [
+        76,
+        82,
+        "ORG"
+      ],
+      [
+        94,
+        103,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Ryhmän kaikkien pelaajien on osallistuttava kiekon etsintään.",
+    "entities": [
+      [
+        16,
+        25,
+        "ROLE"
+      ],
+      [
+        44,
+        50,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Ryhmä pelaa väylän loppuun, ja jokaiselle pelaajalle merkitään väylätuloksen lisäksi kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        12,
+        18,
+        "GAME_CONCEPT"
+      ],
+      [
+        42,
+        52,
+        "ROLE"
+      ],
+      [
+        85,
+        108,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos rikkeestä seuraa vähintään yksi rangaistusheitto, tulee vähintään toisen pelaajan tai kilpailun virallisen toimitsijan vahvistaa huomautus.",
+    "entities": [
+      [
+        31,
+        52,
+        "PENALTY"
+      ],
+      [
+        77,
+        85,
+        "ROLE"
+      ],
+      [
+        100,
+        122,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja ei tee näin, hänen tulokseensa lisätään yksi rangaistusheitto asentovirheestä.\n806.02 Pelialueen ulkopuolinen alue (OB)\n\nA.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        52,
+        73,
+        "PENALTY"
+      ],
+      [
+        91,
+        97,
+        "RULE_REF"
+      ],
+      [
+        98,
+        126,
+        "AREA"
+      ],
+      [
+        128,
+        130,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja katsotaan poissa olevaksi myös, jos hän ei ole pelannut edellistä väylää eikä ole paikalla, kun ryhmä on valmiina aloittamaan seuraavan väylän.",
+    "entities": [
+      [
+        144,
+        150,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja pelaa tarkoituksella virheellisesti saavuttaakseen etua, voidaan hänet sulkea kilpailusta",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi siirtää kirjaamisvastuunsa vain omalle caddielleen.",
+    "entities": [
+      [
+        51,
+        62,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Heittoaika nollautuu ja alkaa alusta, kun pelialue on taas vapaa.",
+    "entities": [
+      [
+        42,
+        50,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Kun väylä on pelattu loppuun, siirrytään seuraavan väylän tiialueelle ja pelataan kyseinen väylä loppuun.",
+    "entities": [
+      [
+        4,
+        9,
+        "GAME_CONCEPT"
+      ],
+      [
+        51,
+        57,
+        "GAME_CONCEPT"
+      ],
+      [
+        58,
+        69,
+        "AREA"
+      ],
+      [
+        91,
+        96,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Yhdellä tai useammalla kohteella (mando) rajataan pystysuora taso (mandolinja), joka määrittää kielletyn reitin.",
+    "entities": [
+      [
+        0,
+        7,
+        "CARDINAL"
+      ],
+      [
+        34,
+        39,
+        "AREA"
+      ],
+      [
+        67,
+        77,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Merkkauskiekko on kiekko, jolla heittopaikka on merkitty säännön 802.06 mukaan.",
+    "entities": [
+      [
+        18,
+        24,
+        "EQUIPMENT"
+      ],
+      [
+        32,
+        44,
+        "GAME_CONCEPT"
+      ],
+      [
+        65,
+        71,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekon alapuolella ei ole pelialustaa, kiekon paikka on pelialustalla kohtisuoraan kiekon yläpuolella.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ],
+      [
+        43,
+        49,
+        "EQUIPMENT"
+      ],
+      [
+        60,
+        73,
+        "AREA"
+      ],
+      [
+        87,
+        93,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Tilapäinen haitta-alue (Casual Area)\n\nA.",
+    "entities": [
+      [
+        0,
+        22,
+        "AREA"
+      ],
+      [
+        24,
+        35,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Ylimääräinen väylä.",
+    "entities": [
+      [
+        13,
+        18,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kahdella tai useammalla pelaajalla on lie yhtä kaukana (esim. sama drop zone), heitetään samassa järjestyksessä kuin missä heittopaikat muodostuivat.",
+    "entities": [
+      [
+        4,
+        12,
+        "CARDINAL"
+      ],
+      [
+        42,
+        45,
+        "GAME_CONCEPT"
+      ],
+      [
+        71,
+        80,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Muussa tapauksessa niille pelaajille, jotka ovat heittäneet yhden heiton väärällä väylällä merkitään yksi rangaistusheitto ja virheellinen heitto mitätöidään.",
+    "entities": [
+      [
+        60,
+        65,
+        "CARDINAL"
+      ],
+      [
+        66,
+        72,
+        "THROW_TYPE"
+      ],
+      [
+        82,
+        90,
+        "GAME_CONCEPT"
+      ],
+      [
+        101,
+        122,
+        "PENALTY"
+      ],
+      [
+        139,
+        145,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Sisällys\n\n800 Pelin kuvaus\n\n801 Sääntöjen noudattaminen",
+    "entities": [
+      [
+        10,
+        13,
+        "CARDINAL"
+      ],
+      [
+        28,
+        31,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Kirjaaja merkitsee väylätulokseksi pelaajan heittojen yhteismäärän, mukaan lukien mahdolliset rangaistusheitot.",
+    "entities": [
+      [
+        35,
+        43,
+        "ROLE"
+      ],
+      [
+        94,
+        110,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "802.04 B tekee heittoasentovirheen ja hänelle merkitään yksi rangaistusheitto.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        56,
+        77,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Kori on suunniteltu kiekkojen kiinni ottamiseen.",
+    "entities": [
+      [
+        20,
+        29,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos virhe havaitaan vasta pelaajan seuraavan heiton jälkeen, pelaaja pelaa väylän loppuun sen hetkiseltä heittopaikalta ja hänen tulokseensa lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        26,
+        34,
+        "ROLE"
+      ],
+      [
+        45,
+        51,
+        "THROW_TYPE"
+      ],
+      [
+        61,
+        68,
+        "ROLE"
+      ],
+      [
+        75,
+        81,
+        "GAME_CONCEPT"
+      ],
+      [
+        105,
+        119,
+        "GAME_CONCEPT"
+      ],
+      [
+        150,
+        173,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Kaikki väärässä ryhmässä heitetyt heitot mitätöidään.",
+    "entities": [
+      [
+        34,
+        40,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekko on metrin sisällä pelialueen kulmasta, lien voi siirtää 1 metrin janalle, joka alkaa kulmasta ja kulkee kiekon kautta.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ],
+      [
+        14,
+        20,
+        "QUANTITY"
+      ],
+      [
+        29,
+        39,
+        "AREA"
+      ],
+      [
+        50,
+        54,
+        "GAME_CONCEPT"
+      ],
+      [
+        67,
+        75,
+        "MEASUREMENT"
+      ],
+      [
+        115,
+        121,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja jatkaa edelliseltä heittopaikalta.",
+    "entities": [
+      [
+        27,
+        41,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "B. Drop zonelta pelataan kuten tiialueelta (katso 802.04.B) tai merkityltä heittopaikalta (katso 802.07.A).",
+    "entities": [
+      [
+        3,
+        15,
+        "AREA"
+      ],
+      [
+        31,
+        42,
+        "AREA"
+      ],
+      [
+        50,
+        58,
+        "RULE_REF"
+      ],
+      [
+        75,
+        89,
+        "GAME_CONCEPT"
+      ],
+      [
+        97,
+        105,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Kiekko tuomitaan kadonneeksi, mikäli sitä ei löydy kolmen minuutin kuluessa siitä, kun kiekon heittänyt pelaaja saapuu paikalle, jossa kiekon oletetaan olevan.",
+    "entities": [
+      [
+        51,
+        66,
+        "MEASUREMENT"
+      ],
+      [
+        87,
+        93,
+        "EQUIPMENT"
+      ],
+      [
+        104,
+        111,
+        "ROLE"
+      ],
+      [
+        135,
+        141,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja saa silti hylätä heittonsa rangaistuksella kohdan 809.01 mukaisesti.",
+    "entities": [
+      [
+        58,
+        64,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajien tulee pelata rata sellaisena kuin se on ja jatkaa siitä, mihin edellinen heitto pysähtyi, ellei näissä säännöissä toisin määrätä.",
+    "entities": [
+      [
+        83,
+        89,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "E. Pelin nopeuttamiseksi myös toinen pelaaja voi heittää ensin, jos seuraavana vuorossa oleva pelaaja siihen suostuu, tai heitto ei vaikuta millään tavalla seuraavana vuorossa olevan pelaajan peliin.\n\nF. Väärällä vuorolla heittäminen on käytösrikkomus.",
+    "entities": [
+      [
+        0,
+        8,
+        "PERSON"
+      ],
+      [
+        30,
+        36,
+        "ORDINAL"
+      ],
+      [
+        37,
+        44,
+        "ROLE"
+      ],
+      [
+        68,
+        78,
+        "DATE"
+      ],
+      [
+        94,
+        101,
+        "ROLE"
+      ],
+      [
+        122,
+        128,
+        "THROW_TYPE"
+      ],
+      [
+        183,
+        191,
+        "ROLE"
+      ],
+      [
+        201,
+        212,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle merkitään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        21,
+        44,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Hylätystä heitosta aiheutuneet rangaistusheitot mitätöidään.",
+    "entities": [
+      [
+        31,
+        47,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi valittaa ryhmän päätöksestä, jolloin hän pelaa myös alkuperäisen spotterin tuomiosta heitetyn heittojen sarjan loppuun varaheittojen sarjana.",
+    "entities": [
+      [
+        77,
+        86,
+        "ROLE"
+      ],
+      [
+        131,
+        144,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos merkkauskiekon takareuna on eri puolella mandolinjan pystysuoraa tasoa kuin heitetty kiekko irtoamishetkellä, pelaaja on suorittanut mandon väärin ja peliä jatketaan kohdan 8.04.01.C mukaan.",
+    "entities": [
+      [
+        4,
+        18,
+        "EQUIPMENT"
+      ],
+      [
+        89,
+        95,
+        "EQUIPMENT"
+      ],
+      [
+        114,
+        121,
+        "ROLE"
+      ],
+      [
+        137,
+        143,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Avausheiton jälkeen jatketaan siitä, mihin edellinen heitto pysähtyi.",
+    "entities": [
+      [
+        53,
+        59,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Haitta ja vapautus\n\n803.01",
+    "entities": [
+      [
+        20,
+        26,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jokaisesta varoituksen saamisen jälkeen saman kierroksen aikana tapahtuneesta aikarajan ylityksestä määrätään pelaajalle yksi rangaistusheitto.",
+    "entities": [
+      [
+        46,
+        56,
+        "GAME_CONCEPT"
+      ],
+      [
+        110,
+        120,
+        "ROLE"
+      ],
+      [
+        121,
+        142,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöratkaisusta valittaminen\n\nA.",
+    "entities": [
+      [
+        32,
+        34,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja, joka toistuvasti heittää tällaista kiekkoa, voidaan sulkea kilpailusta",
+    "entities": [
+      [
+        44,
+        51,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Hylätty heitto lasketaan ja lisäksi pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        0,
+        14,
+        "THROW_TYPE"
+      ],
+      [
+        36,
+        44,
+        "ROLE"
+      ],
+      [
+        45,
+        54,
+        "GAME_CONCEPT"
+      ],
+      [
+        64,
+        85,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja on heittänyt heittopaikalta, joka ei ole oikea heittopaikka.",
+    "entities": [
+      [
+        21,
+        35,
+        "GAME_CONCEPT"
+      ],
+      [
+        55,
+        67,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Heitetty kiekko, joka on pelialustalla pelialueella (in-bounds), merkitsee heittopaikan.\n\nB.",
+    "entities": [
+      [
+        9,
+        15,
+        "EQUIPMENT"
+      ],
+      [
+        25,
+        38,
+        "AREA"
+      ],
+      [
+        39,
+        51,
+        "AREA"
+      ],
+      [
+        53,
+        62,
+        "PRODUCT"
+      ],
+      [
+        75,
+        87,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Heitto\n\nA. Heitto on kiekon lähettäminen tarkoituksella liikkeelle siitä irti päästäen.",
+    "entities": [
+      [
+        8,
+        17,
+        "PERSON"
+      ],
+      [
+        21,
+        27,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Ryhmä siirtyy oikealle väylälle ja aloittaa kierroksen.",
+    "entities": [
+      [
+        44,
+        54,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos peliin puututtiin pelaajan pyynnöstä, katsotaan tämä samaksi kuin että pelaaja itse olisi puuttunut peliin.",
+    "entities": [
+      [
+        22,
+        30,
+        "ROLE"
+      ],
+      [
+        75,
+        82,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Tukipiste on mikä tahansa pelaajan kehon osa, joka on kosketuksissa pelialustaan tai muuhun tukea tarjoavaan kohteeseen sillä hetkellä, kun kiekko irtoaa pelaajasta.",
+    "entities": [
+      [
+        26,
+        34,
+        "ROLE"
+      ],
+      [
+        140,
+        146,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos merkkauskiekko on siirtynyt, se palautetaan ryhmän päätöksen mukaan mahdollisimman lähelle alkuperäistä paikkaansa.",
+    "entities": [
+      [
+        4,
+        18,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja ei saa pelata edellisestä heittopaikasta kuten kohdassa 806.02.D.1.",
+    "entities": [
+      [
+        64,
+        74,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "C. Drop zone on heittopaikka.",
+    "entities": [
+      [
+        3,
+        12,
+        "AREA"
+      ],
+      [
+        16,
+        28,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Hänen tuloksekseen merkitään virheellisesti pelatulla väylällä heitetyt heitot, yksi heitto väylän pelaamiseksi loppuun sekä kaksi rangaistusheittoa virheellisestä pelistä.",
+    "entities": [
+      [
+        54,
+        62,
+        "GAME_CONCEPT"
+      ],
+      [
+        72,
+        78,
+        "THROW_TYPE"
+      ],
+      [
+        80,
+        84,
+        "CARDINAL"
+      ],
+      [
+        85,
+        91,
+        "THROW_TYPE"
+      ],
+      [
+        92,
+        98,
+        "GAME_CONCEPT"
+      ],
+      [
+        125,
+        148,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Mikä tahansa veden kerääntymä, joka on pelialueella (in-bounds) ja jota kilpailunjohtaja ei ole erikseen määrännyt pelattavaksi alueeksi on tilapäinen haitta-alue.",
+    "entities": [
+      [
+        39,
+        51,
+        "AREA"
+      ],
+      [
+        72,
+        88,
+        "ROLE"
+      ],
+      [
+        140,
+        162,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Etäisyys mitataan merkkauskiekon takareunasta korin juureen.",
+    "entities": [
+      [
+        18,
+        32,
+        "EQUIPMENT"
+      ],
+      [
+        46,
+        51,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Ennen kilpailun alkamista pelaajien odotetaan osallistuvan pelaajakokoukseen ja selvittävän radalla vallitsevat erityisolosuhteet ja -säännöt, kuten lisäväylät, poikkeavat avauspaikat ja väylämaalien vaihtoehtoiset sijainnit, pelialueen rajat, mandot ja drop zonet.",
+    "entities": [
+      [
+        26,
+        35,
+        "ROLE"
+      ],
+      [
+        226,
+        236,
+        "AREA"
+      ],
+      [
+        244,
+        250,
+        "AREA"
+      ],
+      [
+        254,
+        264,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "Koriin pelattava väylä on suoritettu loppuun, kun pelaaja irrottaa kiekosta ja kiekko päätyy koriin koriosan tai ketjujen kannattelemaksi ketjunkannattimen alapuolelle.",
+    "entities": [
+      [
+        17,
+        22,
+        "GAME_CONCEPT"
+      ],
+      [
+        50,
+        57,
+        "ROLE"
+      ],
+      [
+        79,
+        85,
+        "EQUIPMENT"
+      ],
+      [
+        93,
+        99,
+        "EQUIPMENT"
+      ],
+      [
+        113,
+        121,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Vain kilpailunjohtaja (tai kilpailunjohtajan tähän tarkoitukseen valtuuttama virallinen toimitsija) voi hylätä pelaajan.",
+    "entities": [
+      [
+        5,
+        21,
+        "ROLE"
+      ],
+      [
+        27,
+        44,
+        "ROLE"
+      ],
+      [
+        77,
+        98,
+        "ROLE"
+      ],
+      [
+        111,
+        119,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Heittopaikan merkitsemisen jälkeen pelaaja saa ottaa valinnaisen vapautuksen ilman lisärangaistusta, eli merkitä uuden heittopaikan, joka on kauempana korista ja pelilinjalla.",
+    "entities": [
+      [
+        35,
+        42,
+        "ROLE"
+      ],
+      [
+        119,
+        131,
+        "THROW_TYPE"
+      ],
+      [
+        151,
+        158,
+        "EQUIPMENT"
+      ],
+      [
+        162,
+        174,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Riippumatta siitä onko lupa saatu, pelaajien tulee kilpailun aikana noudattaa kilpailunjohtajan ilmoittamia väyläkohtaisia sääntöjä.",
+    "entities": [
+      [
+        35,
+        44,
+        "ROLE"
+      ],
+      [
+        78,
+        95,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaajan heitto osuu heittäjään itseensä tai hänen omiin varusteisiinsa, heitto lasketaan ja hänen tulokseensa lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        4,
+        12,
+        "ROLE"
+      ],
+      [
+        13,
+        19,
+        "THROW_TYPE"
+      ],
+      [
+        77,
+        83,
+        "THROW_TYPE"
+      ],
+      [
+        124,
+        145,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Heittäjä, joka yrittää vaikuttaa ryhmän päätökseen, syyllistyy käytösrikkomukseen; ks. 812 Käyttäytyminen.",
+    "entities": [
+      [
+        87,
+        90,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja ei saa siirtää radalla olevia haittoja, lukuun ottamatta seuraavia poikkeuksia:\n\n    Pelaaja saa siirtää lien takana pelialustalla olevaa irrallista haittaa (casual obstacle).",
+    "entities": [
+      [
+        113,
+        117,
+        "GAME_CONCEPT"
+      ],
+      [
+        125,
+        138,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Kahden metrin sääntö ei ole voimassa, ellei kilpailunjohtaja ole erikseen ilmoittanut sen olevan voimassa koko radalla, tietyillä väylillä tai yksittäisissä paikoissa.",
+    "entities": [
+      [
+        0,
+        13,
+        "MEASUREMENT"
+      ],
+      [
+        44,
+        60,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos virallinen toimitsija on välittömästi tavoitettavissa, ryhmä voi siirtyä sivuun ja antaa muiden ryhmien ohittaa heidät, kun virallinen toimitsija kuulee heitä.",
+    "entities": [
+      [
+        4,
+        25,
+        "ROLE"
+      ],
+      [
+        128,
+        149,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pyyhkeen, pehmusteen tai vastaavan käyttäminen tukipisteen alla on sallittua, kunhan se on korkeintaan 1 cm paksuinen litistettynä.",
+    "entities": [
+      [
+        47,
+        58,
+        "GAME_CONCEPT"
+      ],
+      [
+        103,
+        107,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "802.02 Heittojärjestys\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        24,
+        26,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle merkitään rangaistusheittoja poissaolosta oikeassa ryhmässä, mikäli hän ei ehdi oikeaan ryhmään ajoissa.",
+    "entities": [
+      [
+        21,
+        39,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Poissa olevan pelaajan tulokseksi merkitään par+4 (väylän par ja lisätään neljä rangaistusheittoa) jokaiselta väylältä, jolta hän on poissa.",
+    "entities": [
+      [
+        14,
+        22,
+        "ROLE"
+      ],
+      [
+        23,
+        33,
+        "GAME_CONCEPT"
+      ],
+      [
+        51,
+        57,
+        "GAME_CONCEPT"
+      ],
+      [
+        58,
+        61,
+        "GAME_CONCEPT"
+      ],
+      [
+        74,
+        97,
+        "PENALTY"
+      ],
+      [
+        110,
+        118,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Haitan siirtäminen\n\nA.",
+    "entities": [
+      [
+        20,
+        22,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos eri tulkintojen heittopaikat olisivat samat, ei varaheittojen sarjaa heitetä.",
+    "entities": [
+      [
+        52,
+        65,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Kadonnut kiekko (lost disc)",
+    "entities": [
+      [
+        0,
+        15,
+        "GAME_CONCEPT"
+      ],
+      [
+        17,
+        26,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Luonnolliset esteet ovat oleellinen osa peliä, eivätkä pelaajat saa muuttaa niitä helpottaakseen väylän pelaamista.",
+    "entities": [
+      [
+        55,
+        63,
+        "ROLE"
+      ],
+      [
+        97,
+        103,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Ennen kiekon irtoamishetkeä ja sen jälkeen tukipisteitä saa olla myös tiipaikan ulkopuolella, mutta ei irtoamishetkellä.",
+    "entities": [
+      [
+        6,
+        12,
+        "EQUIPMENT"
+      ],
+      [
+        43,
+        55,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Kaikki hyväksytyt kiekot löytyvät osoitteesta: pdga.com/technical-standards/equipment-certification/discs\n\nB.",
+    "entities": [
+      [
+        18,
+        24,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Kun kaikkien pelaajien heittopaikka on muu kuin tiialue, peliä jatkaa aina kulloinkin kauimpana korista oleva pelaaja (vuorossa oleva pelaaja).",
+    "entities": [
+      [
+        13,
+        22,
+        "ROLE"
+      ],
+      [
+        23,
+        35,
+        "GAME_CONCEPT"
+      ],
+      [
+        48,
+        55,
+        "AREA"
+      ],
+      [
+        96,
+        103,
+        "EQUIPMENT"
+      ],
+      [
+        110,
+        117,
+        "ROLE"
+      ],
+      [
+        134,
+        141,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "C. Kahden metrin sääntö ei koske pelattavan väylän korin kannattelemaa kiekkoa.\n\nD.",
+    "entities": [
+      [
+        3,
+        16,
+        "MEASUREMENT"
+      ],
+      [
+        44,
+        50,
+        "GAME_CONCEPT"
+      ],
+      [
+        51,
+        56,
+        "EQUIPMENT"
+      ],
+      [
+        71,
+        78,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Yleistä\nA.02 Heittojärjestys\nA.03 Rangaistukset",
+    "entities": [
+      [
+        8,
+        12,
+        "RULE_REF"
+      ],
+      [
+        29,
+        33,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Tulosten kirjaaminen\nA.05",
+    "entities": [
+      [
+        21,
+        25,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heitetty kiekko hajoaa kappaleiksi heiton aikana, kiekon paikka määritetään suurimman palan mukaan.",
+    "entities": [
+      [
+        13,
+        19,
+        "EQUIPMENT"
+      ],
+      [
+        39,
+        45,
+        "THROW_TYPE"
+      ],
+      [
+        54,
+        60,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kiekko on siirtynyt sen jälkeen, kun se on pysähtynyt pelialustalle pelialueella, se palautetaan ryhmän päätöksen mukaan siihen paikkaan, johon se pysähtyi.",
+    "entities": [
+      [
+        4,
+        10,
+        "EQUIPMENT"
+      ],
+      [
+        72,
+        84,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi siirtää heittopaikan miten kauas tahansa pelilinjalla korista pois päin.",
+    "entities": [
+      [
+        20,
+        32,
+        "THROW_TYPE"
+      ],
+      [
+        53,
+        65,
+        "GAME_CONCEPT"
+      ],
+      [
+        66,
+        73,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Itse heitto mitätöidään eikä sitä lasketa tulokseen.",
+    "entities": [
+      [
+        5,
+        11,
+        "THROW_TYPE"
+      ],
+      [
+        42,
+        51,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Kun pelaajan kiekko tuomitaan kadonneeksi, hänen tulokseensa lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        4,
+        12,
+        "ROLE"
+      ],
+      [
+        13,
+        19,
+        "EQUIPMENT"
+      ],
+      [
+        70,
+        91,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Valmistuksen jälkeen sallitut muutokset kiekkoihin:\n\n    normaali kuluminen käytössä\n    normaalin kulumisen jälkien tai pienten valuvirheiden kohtuullinen hiominen\n    merkkaaminen tussilla tai värjäysaineella\n    foliopainaminen (hot stamping), mustetulostus tai värjäys väriaineella, kunhan tekniset mitat eivät muutu\n    kiekon painatusten poistaminen, kunhan tekniset mitat eivät muutu\n\nC. Valmistuksen jälkeen kiellettyjä muutoksia on esimerkiksi:\n\n    muutokset, jotka muuttavat kiekon alkuperäisiä lento-ominaisuuksia.\n    merkittävä hiominen\n    havaittavan paksuisen pintakerroksen lisääminen, esimerkiksi maalaaminen\n    tarkoituksellinen kiekon muodon muuttaminen niin, ettei se ole enää pyöreä ja kiekon muotoinen.\n\nD.",
+    "entities": [
+      [
+        325,
+        331,
+        "EQUIPMENT"
+      ],
+      [
+        486,
+        492,
+        "EQUIPMENT"
+      ],
+      [
+        650,
+        656,
+        "EQUIPMENT"
+      ],
+      [
+        710,
+        716,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "C. Jos on vakuuttava näyttö siitä, että heitto päätyi pelialueen ulkopuolelle, kiekkoa ei tarvitse löytää, vaan sen katsotaan olevan pelialueen ulkopuolella.\n\nD.",
+    "entities": [
+      [
+        40,
+        46,
+        "THROW_TYPE"
+      ],
+      [
+        54,
+        64,
+        "AREA"
+      ],
+      [
+        79,
+        86,
+        "EQUIPMENT"
+      ],
+      [
+        133,
+        156,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Mistä tahansa myöhemmästä käytösrikkeestä saman kierroksen aikana seuraa yksi rangaistusheitto.",
+    "entities": [
+      [
+        48,
+        58,
+        "GAME_CONCEPT"
+      ],
+      [
+        73,
+        94,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jokaisen pelaajan on pidettävä riippumatonta tuloskorttia ja kirjattava koko ryhmän tulokset jokaisen väylän jälkeen.",
+    "entities": [
+      [
+        9,
+        17,
+        "ROLE"
+      ],
+      [
+        102,
+        108,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Kiekon paikka on se kohta, johon kiekko jää paikalleen ensimmäisen kerran.",
+    "entities": [
+      [
+        33,
+        39,
+        "EQUIPMENT"
+      ],
+      [
+        55,
+        66,
+        "ORDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Kun tuloskortit tai sähköiset tulokset on palautettu, kirjattu kokonaistulos on lopullinen lukuun ottamatta seuraavia tilanteita:\n\n    Tulokseen voidaan lisätä tai poistaa rangaistusheittoja siihen saakka, kunnes kilpailunjohtaja julistaa kilpailun virallisesti päättyneeksi tai kun kaikki muistopalkinnot on jaettu.",
+    "entities": [
+      [
+        63,
+        76,
+        "GAME_CONCEPT"
+      ],
+      [
+        172,
+        190,
+        "PENALTY"
+      ],
+      [
+        213,
+        229,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Rangaistusalueelle heittäneen pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        0,
+        18,
+        "AREA"
+      ],
+      [
+        30,
+        38,
+        "ROLE"
+      ],
+      [
+        39,
+        48,
+        "GAME_CONCEPT"
+      ],
+      [
+        58,
+        79,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Tämä mahdollisuus koskee esimerkiksi kohdan 811.F mukaisia virheitä, mutta ei ole rajoitettu niihin.",
+    "entities": [
+      [
+        44,
+        49,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajan on pyydettäessä näytettävä tuloskorttinsa viralliselle toimitsijalle tai muille ryhmän pelaajille.",
+    "entities": [
+      [
+        64,
+        77,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "C. Kun heitetty kiekko ei ole pelialustalla pelialueella tai kun heittopaikkaa sääntöjen määräämällä tavalla siirretään, tulee heittopaikka merkitä minillä kyseisen säännön mukaisesti.",
+    "entities": [
+      [
+        16,
+        22,
+        "EQUIPMENT"
+      ],
+      [
+        30,
+        43,
+        "AREA"
+      ],
+      [
+        44,
+        56,
+        "AREA"
+      ],
+      [
+        127,
+        139,
+        "GAME_CONCEPT"
+      ],
+      [
+        148,
+        155,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "801.01 Reiluuden periaate\n801.02",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        26,
+        32,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Jos kadonneita kiekkoja varten on määritetty drop zone, kilpailunjohtaja voi etukäteen sallia, että pelaajat voivat halutessaan mennä suoraan drop zonelle, jolloin tulokseen lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        45,
+        54,
+        "AREA"
+      ],
+      [
+        56,
+        72,
+        "ROLE"
+      ],
+      [
+        100,
+        108,
+        "ROLE"
+      ],
+      [
+        142,
+        154,
+        "AREA"
+      ],
+      [
+        164,
+        173,
+        "GAME_CONCEPT"
+      ],
+      [
+        183,
+        206,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja ottaa vapautuksen, hän merkitsee uuden heittopaikan pelilinjalla korista pois päin lähimpään vapauttavaan paikkaan (kilpailunjohtajan määräyksellä vapautusta voi saada enemmän).\n\nB.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        51,
+        63,
+        "THROW_TYPE"
+      ],
+      [
+        64,
+        76,
+        "GAME_CONCEPT"
+      ],
+      [
+        77,
+        84,
+        "EQUIPMENT"
+      ],
+      [
+        128,
+        145,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pakollinen vapautusalue katsotaan OB-alueeksi ja pelataan täysin samoin kuten OB-alue, mutta pelaajan tulokseen ei lisätä rangaistusheittoa.",
+    "entities": [
+      [
+        0,
+        23,
+        "AREA"
+      ],
+      [
+        93,
+        101,
+        "ROLE"
+      ],
+      [
+        102,
+        111,
+        "GAME_CONCEPT"
+      ],
+      [
+        122,
+        139,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "811 Virheellinen peli (Misplay)\n\nA.",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        4,
+        21,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "809.02 Varaheitto (Provisional Throw)\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        19,
+        36,
+        "THROW_TYPE"
+      ],
+      [
+        39,
+        41,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Väylämaali, esimerkiksi kori, on laite, jonka tarkoitus on määrittää väylän pelaaminen loppuun yksiselitteisesti.",
+    "entities": [
+      [
+        24,
+        28,
+        "EQUIPMENT"
+      ],
+      [
+        69,
+        75,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Irrallisia haittoja ovat\n\n        pienet kivet, pienet irtonaiset oksat, kävyt, lehdet, risut, jotka pelaaja voi helposti ja nopeasti siirtää itse pois; tai mitkä tahansa muut haitat, jotka kilpailunjohtaja määrittelee irrallisiksi haitoiksi; ja\n        jotka eivät ole tarkoituksella radan tai tapahtuman osaksi asennettuja; ja\n        jotka eivät ole kiinni pelialustassa.",
+    "entities": [
+      [
+        101,
+        108,
+        "ROLE"
+      ],
+      [
+        190,
+        206,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Ihmiseen tai eläimeen osumisen jälkeen peliä jatketaan siitä, mihin kiekko jäi paikalleen.",
+    "entities": [
+      [
+        68,
+        74,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Harjoitusheiton heittäneen pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        27,
+        35,
+        "ROLE"
+      ],
+      [
+        36,
+        45,
+        "GAME_CONCEPT"
+      ],
+      [
+        55,
+        76,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Uusi heittopaikka tulee merkitä minillä.\n\nE.",
+    "entities": [
+      [
+        5,
+        17,
+        "GAME_CONCEPT"
+      ],
+      [
+        32,
+        39,
+        "EQUIPMENT"
+      ],
+      [
+        42,
+        44,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja palauttaa tuloskortin, jossa hänen yhteistuloksensa tai väylätuloksensa on kirjattu väärin, laskettu väärin tai puuttuu kokonaan, lisätään pelaajan kierrostulokseen kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        22,
+        33,
+        "EQUIPMENT"
+      ],
+      [
+        151,
+        159,
+        "ROLE"
+      ],
+      [
+        177,
+        200,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Muut heitot\n\n809.01 Hylätty heitto (Abandoned Throw)\n809.02",
+    "entities": [
+      [
+        5,
+        11,
+        "THROW_TYPE"
+      ],
+      [
+        13,
+        19,
+        "RULE_REF"
+      ],
+      [
+        20,
+        34,
+        "THROW_TYPE"
+      ],
+      [
+        36,
+        51,
+        "THROW_TYPE"
+      ],
+      [
+        53,
+        59,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Kaikista muista heittopaikoista heittäessä pelaajalla on 45 sekuntia aikaa heittää.",
+    "entities": [
+      [
+        57,
+        68,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle merkitään jokaiselle pelaamatta jääneelle väylälle tulokseksi kyseisen väylän par+4 .",
+    "entities": [
+      [
+        62,
+        72,
+        "GAME_CONCEPT"
+      ],
+      [
+        82,
+        88,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja siirtää heittopaikkaa muutoin kuin säännön mahdollistamana, hän heittää väärältä heittopaikalta virheelliseen pelin säännön 811.F mukaisesti.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        93,
+        107,
+        "GAME_CONCEPT"
+      ],
+      [
+        136,
+        141,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "Muussa tapauksessa äänestyksestä pidättäytyminen on käytösrikkomus; ks. 812",
+    "entities": [
+      [
+        72,
+        75,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Tiialue voidaan nimetä drop zoneksi.\n\nD. Kaikissa muissa tapauksissa heittopaikka on 20 cm leveä ja 30 cm pitkä suorakulmio merkkauskiekon takareunan takana ja jonka keskilinja on pelilinjalla.",
+    "entities": [
+      [
+        23,
+        35,
+        "PRODUCT"
+      ],
+      [
+        69,
+        81,
+        "GAME_CONCEPT"
+      ],
+      [
+        85,
+        90,
+        "MEASUREMENT"
+      ],
+      [
+        100,
+        105,
+        "MEASUREMENT"
+      ],
+      [
+        124,
+        138,
+        "EQUIPMENT"
+      ],
+      [
+        180,
+        192,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi ottaa kiekon takaisin käyttöön normaalien sääntöjen mukaisesti.",
+    "entities": [
+      [
+        18,
+        24,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "C. Jokaisen väylän jälkeen jokainen kirjaa ryhmän jokaisen pelaajan tuloksen sellaisella tavalla, että jokaisen pelaajan tulos tulee varmasti selväksi koko ryhmälle.",
+    "entities": [
+      [
+        12,
+        18,
+        "GAME_CONCEPT"
+      ],
+      [
+        59,
+        67,
+        "ROLE"
+      ],
+      [
+        68,
+        76,
+        "GAME_CONCEPT"
+      ],
+      [
+        112,
+        120,
+        "ROLE"
+      ],
+      [
+        121,
+        126,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "802.04 Avausheitto\n\nA. Jokaisella väylällä peli aloitetaan tiialueelta.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        7,
+        18,
+        "ORG"
+      ],
+      [
+        34,
+        42,
+        "GAME_CONCEPT"
+      ],
+      [
+        59,
+        70,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "809.03 Harjoitusheitto (Practice Throw)\n\nA. Harjoitusheitoiksi lasketaan kaikki heitot, joiden tarkoitus ei ole yrittää muuttaa heittopaikkaa, paitsi alle 5 metriä ilmassa lentävät heitot, joiden tarkoitus on joko laittaa sivuun kiekko, jota ei käytä, tai palauttaa kiekko pelaajalle.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        24,
+        38,
+        "THROW_TYPE"
+      ],
+      [
+        80,
+        86,
+        "THROW_TYPE"
+      ],
+      [
+        155,
+        163,
+        "MEASUREMENT"
+      ],
+      [
+        181,
+        187,
+        "THROW_TYPE"
+      ],
+      [
+        229,
+        235,
+        "EQUIPMENT"
+      ],
+      [
+        266,
+        272,
+        "EQUIPMENT"
+      ],
+      [
+        273,
+        283,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "804 Määrätyt reitit\n804.01",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        4,
+        19,
+        "AREA"
+      ],
+      [
+        20,
+        26,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Katso poikkeus tähän sääntöön kohdasta 802.03.C.\n    Pelaamatta jäänyt väylä.",
+    "entities": [
+      [
+        39,
+        48,
+        "PRODUCT"
+      ],
+      [
+        71,
+        76,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "C. Tilapäiseltä haitta-alueelta saa siirtää heittopaikan ilman rangaistusta suoraan pelilinjalla väylämaalista pois päin ensimmäiseen vapauttavaan paikkaan.",
+    "entities": [
+      [
+        0,
+        15,
+        "PERSON"
+      ],
+      [
+        44,
+        56,
+        "THROW_TYPE"
+      ],
+      [
+        84,
+        96,
+        "GAME_CONCEPT"
+      ],
+      [
+        121,
+        133,
+        "ORDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Valinnainen vapautus\n\nA.",
+    "entities": [
+      [
+        22,
+        24,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Luovuttaminen\nA.06 Ottelun voittaminen\n\nLiite B: Parifrisbeegolfin ja joukkuefrisbeegolfin säännöt\n\nB.01",
+    "entities": [
+      [
+        14,
+        18,
+        "RULE_REF"
+      ],
+      [
+        100,
+        104,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Rangaistusheittoja ei lisätä, jos pelaaja on palauttanut muuten oikein täytetyn tuloskortin, mutta tulosta on muutettu jälkikäteen havaittujen sääntörikkomusten vuoksi.",
+    "entities": [
+      [
+        34,
+        41,
+        "ROLE"
+      ],
+      [
+        80,
+        91,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Kiekon irtoamishetkellä heittäjän on kosketettava tiialueen pintaa vähintään yhdellä tukipisteellä, ja kaikkien tukipisteiden on oltava tiipaikan alueen sisäpuolella.",
+    "entities": [
+      [
+        24,
+        33,
+        "ROLE"
+      ],
+      [
+        50,
+        59,
+        "AREA"
+      ],
+      [
+        67,
+        84,
+        "CARDINAL"
+      ],
+      [
+        112,
+        125,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos hylätylle heitolle on määritelty drop zone, pelaaja voi heittää drop zonelta edellisen heittopaikan sijasta.",
+    "entities": [
+      [
+        37,
+        46,
+        "AREA"
+      ],
+      [
+        48,
+        55,
+        "ROLE"
+      ],
+      [
+        68,
+        80,
+        "AREA"
+      ],
+      [
+        91,
+        103,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Kierros on päättynyt ja pelaajalta on jäänyt yksi tai useampia väyliä heittämättä.",
+    "entities": [
+      [
+        45,
+        49,
+        "CARDINAL"
+      ],
+      [
+        63,
+        69,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "C. Rangaistusalueelle heittäneen pelaajan tulokseen lisätään yksi rangaistusheitto.",
+    "entities": [
+      [
+        3,
+        21,
+        "AREA"
+      ],
+      [
+        33,
+        41,
+        "ROLE"
+      ],
+      [
+        42,
+        51,
+        "GAME_CONCEPT"
+      ],
+      [
+        61,
+        82,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Virallinen toimitsija voi määrätä pelaajan pelaamaan yhden tai useamman väylän uudestaan.",
+    "entities": [
+      [
+        0,
+        21,
+        "ROLE"
+      ],
+      [
+        34,
+        42,
+        "ROLE"
+      ],
+      [
+        53,
+        58,
+        "CARDINAL"
+      ],
+      [
+        72,
+        78,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelilinja on kuvitteellinen linja pelialustalla, joka kulkee väylämaalin keskipisteestä merkkauskiekon keskikohtaan ja siitä taaksepäin.",
+    "entities": [
+      [
+        34,
+        47,
+        "AREA"
+      ],
+      [
+        61,
+        72,
+        "EQUIPMENT"
+      ],
+      [
+        88,
+        102,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Mando on siis suoritettu väärin heti, kun kiekko rikkoo mandolinjan pystysuoran tason riippumatta suunnasta ja riippumatta mihin kiekko lopulta päätyy.",
+    "entities": [
+      [
+        0,
+        5,
+        "PERSON"
+      ],
+      [
+        42,
+        48,
+        "EQUIPMENT"
+      ],
+      [
+        129,
+        135,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Väylän ensimmäisen heiton heittopaikka on tiialue.",
+    "entities": [
+      [
+        7,
+        18,
+        "ORDINAL"
+      ],
+      [
+        19,
+        25,
+        "GAME_CONCEPT"
+      ],
+      [
+        26,
+        38,
+        "GAME_CONCEPT"
+      ],
+      [
+        42,
+        49,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja jatkaa samalta heittopaikalta, josta heitti hylkäämänsä heiton.",
+    "entities": [
+      [
+        23,
+        37,
+        "GAME_CONCEPT"
+      ],
+      [
+        64,
+        70,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos ryhmä toteaa heitetylle kiekolle saavuttuaan, että spotterin tulkinta oli ollut virheellinen, jatketaan peliä ryhmän päätöksellä oikeasta paikasta.",
+    "entities": [
+      [
+        55,
+        64,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Väärässä järjestyksessä pelattujen väylien määrästä riippumatta pelaajan tulokseen lisätään yhteensä kaksi rangaistusheittoa virheellisestä pelistä.",
+    "entities": [
+      [
+        64,
+        72,
+        "ROLE"
+      ],
+      [
+        73,
+        82,
+        "GAME_CONCEPT"
+      ],
+      [
+        101,
+        124,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Välineet\n\n813.01 Sääntöjen vastainen kiekko\n813.02",
+    "entities": [
+      [
+        10,
+        16,
+        "RULE_REF"
+      ],
+      [
+        37,
+        43,
+        "EQUIPMENT"
+      ],
+      [
+        44,
+        50,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Virheellisiä pelejä ovat:\n\n    Väärä heittopaikka.",
+    "entities": [
+      [
+        37,
+        49,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöjä tulkitessaan pelaajien tulee käyttää sitä sääntöä, joka lähimmin käsittelee kyseistä tilannetta.\n\nB.",
+    "entities": [
+      [
+        22,
+        31,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Heittopaikkaa merkittäessä voi enintään metrin vapautuksen ottaa miltä tahansa korkeudelta OB-viivasta.\n\nG.",
+    "entities": [
+      [
+        31,
+        46,
+        "QUANTITY"
+      ],
+      [
+        91,
+        102,
+        "PRODUCT"
+      ],
+      [
+        105,
+        107,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "806.04 Pakollinen vapautusalue\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        7,
+        30,
+        "AREA"
+      ],
+      [
+        32,
+        34,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "806 Määritellyt alueet\n\n806.01 Puttialue\n806.02 Pelialueen ulkopuolinen alue (OB)\n806.03",
+    "entities": [
+      [
+        0,
+        3,
+        "CARDINAL"
+      ],
+      [
+        24,
+        30,
+        "RULE_REF"
+      ],
+      [
+        41,
+        47,
+        "RULE_REF"
+      ],
+      [
+        48,
+        76,
+        "AREA"
+      ],
+      [
+        78,
+        80,
+        "AREA"
+      ],
+      [
+        82,
+        88,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Mini asetetaan pelialustalle pelilinjalle siten, että se koskettaa heitetyn kiekon etureunaa (=korin puolelle).",
+    "entities": [
+      [
+        76,
+        82,
+        "EQUIPMENT"
+      ],
+      [
+        95,
+        100,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Tii tai tiialue on tiimaton rajaama alue.",
+    "entities": [
+      [
+        8,
+        15,
+        "AREA"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja lopettaa kierroksen tai heittää avausheittonsa seuraavalla väylällä suorittamatta edellistä väylää loppuun.",
+    "entities": [
+      [
+        17,
+        27,
+        "GAME_CONCEPT"
+      ],
+      [
+        40,
+        54,
+        "THROW_TYPE"
+      ],
+      [
+        67,
+        75,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja on ollut ryhmän mukana, mutta ei ole paikalla omalla vuorollaan, hänelle annetaan 30 sekuntia aikaa liittyä ryhmään.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        94,
+        105,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Kilpailunjohtaja voi sulkea pelaajan kilpailusta toistuvasta käyttäytymissääntöjen rikkomisesta.",
+    "entities": [
+      [
+        28,
+        36,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja ei saa:\n\n    heittää, jos heitto voi vahingoittaa jotakuta tai häiritä toista pelaajaa\n    heittää väärällä vuorolla ilman vuorossa olevan lupaa tai, jos se voisi vaikuttaa toiseen pelaajaan\n    häiritä tai käyttäytyä epäurheilijamaisesti.",
+    "entities": [
+      [
+        34,
+        40,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Radan jokainen väylä aloitetaan tiialueelta ja päätetään väylämaaliin eli koriin.",
+    "entities": [
+      [
+        15,
+        20,
+        "GAME_CONCEPT"
+      ],
+      [
+        32,
+        43,
+        "AREA"
+      ],
+      [
+        57,
+        69,
+        "EQUIPMENT"
+      ],
+      [
+        74,
+        80,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Pelialusta on pinta, joka kantaa pelaajan (yleensä maanpinta) ja, josta on kohtuullisesti mahdollista ottaa heittoasento.",
+    "entities": [
+      [
+        33,
+        41,
+        "ROLE"
+      ],
+      [
+        108,
+        120,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos toinen pelaaja tai virallinen toimitsija epäilee kiekon sääntöjenmukaisuutta, kiekkoa pidetään sääntöjen vastaisena, ellei kilpailunjohtaja sitä erikseen hyväksy.",
+    "entities": [
+      [
+        4,
+        10,
+        "ORDINAL"
+      ],
+      [
+        11,
+        18,
+        "ROLE"
+      ],
+      [
+        23,
+        44,
+        "ROLE"
+      ],
+      [
+        53,
+        59,
+        "EQUIPMENT"
+      ],
+      [
+        82,
+        89,
+        "EQUIPMENT"
+      ],
+      [
+        127,
+        143,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Heittäminen\n\n802.01 Heitto\n802.02 Heittojärjestys\n802.03 Liiallinen ajankäyttö\n802.04",
+    "entities": [
+      [
+        13,
+        19,
+        "RULE_REF"
+      ],
+      [
+        27,
+        33,
+        "RULE_REF"
+      ],
+      [
+        50,
+        56,
+        "RULE_REF"
+      ],
+      [
+        79,
+        85,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Muut heitot\n809.01 Hylätty heitto (Abandoned Throw)\n\nA.",
+    "entities": [
+      [
+        5,
+        11,
+        "THROW_TYPE"
+      ],
+      [
+        12,
+        18,
+        "RULE_REF"
+      ],
+      [
+        19,
+        33,
+        "THROW_TYPE"
+      ],
+      [
+        35,
+        50,
+        "THROW_TYPE"
+      ],
+      [
+        53,
+        55,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "E. Pelaaja aloittaa vuoronsa, kun hän aloittaa minkä tahansa toiminnon, joka osoittaa heiton valmistelua.",
+    "entities": [
+      [
+        0,
+        10,
+        "PERSON"
+      ],
+      [
+        86,
+        92,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Tilapäinen haitta-alue (Casual Area)\n806.04 Vapautusalue (Relief Area)\n806.05 Rangaistusalue (Hazard)",
+    "entities": [
+      [
+        0,
+        22,
+        "AREA"
+      ],
+      [
+        24,
+        35,
+        "AREA"
+      ],
+      [
+        37,
+        43,
+        "RULE_REF"
+      ],
+      [
+        44,
+        56,
+        "AREA"
+      ],
+      [
+        58,
+        69,
+        "ORG"
+      ],
+      [
+        71,
+        77,
+        "RULE_REF"
+      ],
+      [
+        78,
+        92,
+        "AREA"
+      ],
+      [
+        94,
+        100,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "text": "Vain toisen heittosarjan heitot lasketaan väylän lopulliseen tulokseen.",
+    "entities": [
+      [
+        5,
+        11,
+        "ORDINAL"
+      ],
+      [
+        25,
+        31,
+        "THROW_TYPE"
+      ],
+      [
+        42,
+        48,
+        "GAME_CONCEPT"
+      ],
+      [
+        61,
+        70,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Määritellyt kiekon paikat",
+    "entities": [
+      [
+        12,
+        18,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Varaheitto (Provisional Throw)",
+    "entities": [
+      [
+        0,
+        10,
+        "ORG"
+      ],
+      [
+        12,
+        29,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Yleistä\nB.02 Heittojärjestys\nB.03 Rangaistukset\nB.04 Heittopaikka (lie)\nB.05 Pelimuodot\n\nLiite C: Lisätietoja\n\nLiite D: Muuntotaulukko\n\nLiite E:",
+    "entities": [
+      [
+        8,
+        12,
+        "RULE_REF"
+      ],
+      [
+        29,
+        33,
+        "RULE_REF"
+      ],
+      [
+        48,
+        52,
+        "RULE_REF"
+      ],
+      [
+        53,
+        71,
+        "GAME_CONCEPT"
+      ],
+      [
+        72,
+        76,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": ": PDGA:n kiertuestandardit\n\nOsa 6: Sääntökirjan ja kilpailuoppaan poikkeukset Pohjois-Amerikan ulkopuolella\nFrisbeegolfin viralliset säännöt\n800 Pelin kuvaus\n\nFrisbeegolfissa on tarkoitus suorittaa rata alusta loppuun mahdollisimman pienellä heittomäärällä.",
+    "entities": [
+      [
+        2,
+        8,
+        "ORG"
+      ],
+      [
+        32,
+        33,
+        "CARDINAL"
+      ],
+      [
+        78,
+        94,
+        "GPE"
+      ],
+      [
+        108,
+        121,
+        "PERSON"
+      ],
+      [
+        141,
+        144,
+        "CARDINAL"
+      ],
+      [
+        159,
+        174,
+        "PRODUCT"
+      ]
+    ]
+  },
+  {
+    "text": "805.02 Kiekko yli kahden metrin korkeudessa\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ],
+      [
+        18,
+        31,
+        "MEASUREMENT"
+      ],
+      [
+        45,
+        47,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Jos pelaaja heittää uudestaan samalta heittopaikalta tai heittää uusintaheiton, pelaaja jatkaa vuorossa.",
+    "entities": [
+      [
+        4,
+        11,
+        "ROLE"
+      ],
+      [
+        38,
+        52,
+        "GAME_CONCEPT"
+      ],
+      [
+        65,
+        78,
+        "THROW_TYPE"
+      ],
+      [
+        80,
+        87,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Katso 811.F.5 miten tuomitaan, jos pelaaja ei ole paikalla omalla vuorollaan.",
+    "entities": [
+      [
+        35,
+        42,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Radalla on yleensä 9 tai 18 väylää, joilta jokaiselta lasketaan tulos erikseen.",
+    "entities": [
+      [
+        19,
+        20,
+        "CARDINAL"
+      ],
+      [
+        25,
+        27,
+        "CARDINAL"
+      ],
+      [
+        64,
+        69,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Sääntöjen vastaista välinettä kierroksen aikana käyttävän pelaajan tulokseen lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        30,
+        40,
+        "GAME_CONCEPT"
+      ],
+      [
+        58,
+        66,
+        "ROLE"
+      ],
+      [
+        67,
+        76,
+        "GAME_CONCEPT"
+      ],
+      [
+        86,
+        109,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos yksikin ryhmän pelaajista on heittänyt enemmän kuin yhden heiton väylällä, koko ryhmä on pelannut väylän väärin.",
+    "entities": [
+      [
+        4,
+        11,
+        "CARDINAL"
+      ],
+      [
+        56,
+        61,
+        "CARDINAL"
+      ],
+      [
+        62,
+        68,
+        "THROW_TYPE"
+      ],
+      [
+        69,
+        77,
+        "GAME_CONCEPT"
+      ],
+      [
+        102,
+        108,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos ensimmäinen äänestys päättyy tasatulokseen, heittäjän on tällöin äänestettävä tasatuloksen ratkaisemiseksi.",
+    "entities": [
+      [
+        4,
+        15,
+        "ORDINAL"
+      ],
+      [
+        48,
+        57,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Kilpailunjohtaja on kilpailun kilpailun toimitsijoiden päällikkö (head tournament official).",
+    "entities": [
+      [
+        40,
+        54,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Varaheittoja ei saa heittää seuraavissa tilanteissa, vaikka 809.02.C:n ehdot muutoin täyttyisivät:\n\n    Kun mando on mahdollisesti pelattu väärin (ks. 804.01).",
+    "entities": [
+      [
+        60,
+        70,
+        "PERSON"
+      ],
+      [
+        108,
+        113,
+        "AREA"
+      ],
+      [
+        151,
+        157,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "H. Kilpailunjohtaja voi etukäteen määritellä tietylle OB-alueelle enemmän kuin 1 metrin vapautuksen.",
+    "entities": [
+      [
+        0,
+        19,
+        "PERSON"
+      ],
+      [
+        79,
+        87,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Ensimmäisestä käytösrikkeestä pelaajalle merkitään varoitus.",
+    "entities": [
+      [
+        0,
+        13,
+        "ORDINAL"
+      ],
+      [
+        30,
+        40,
+        "ROLE"
+      ],
+      [
+        51,
+        59,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Toistuvista rikkeistä määrätään kustakin rangaistusheitto.",
+    "entities": [
+      [
+        41,
+        57,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Jos lie on tiialueella, käytetään pelilinjan määrittämiseksi koria lähinnä olevaa tiialueen kohtaa merkkauskiekon sijasta.",
+    "entities": [
+      [
+        4,
+        7,
+        "GAME_CONCEPT"
+      ],
+      [
+        34,
+        44,
+        "GAME_CONCEPT"
+      ],
+      [
+        82,
+        91,
+        "AREA"
+      ],
+      [
+        99,
+        113,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos ryhmä ei pääse yhteisymmärrykseen pelaajan tuloksesta, heidän tulee pyytää virallisen toimitsijan tai kilpailunjohtajan apua heti, kun se on käytännöllistä.",
+    "entities": [
+      [
+        38,
+        46,
+        "ROLE"
+      ],
+      [
+        79,
+        101,
+        "ROLE"
+      ],
+      [
+        106,
+        123,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajalle merkitään pelatun väylän väylätulos, ja lisätään kaksi rangaistusheittoa.",
+    "entities": [
+      [
+        29,
+        35,
+        "GAME_CONCEPT"
+      ],
+      [
+        36,
+        46,
+        "GAME_CONCEPT"
+      ],
+      [
+        60,
+        83,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "Hänen tulokseensa lisätään yksi rangaistusheitto.\n803.04 Radan vahingoittaminen\n\nA.",
+    "entities": [
+      [
+        27,
+        48,
+        "PENALTY"
+      ],
+      [
+        50,
+        56,
+        "RULE_REF"
+      ],
+      [
+        81,
+        83,
+        "PERSON"
+      ]
+    ]
+  },
+  {
+    "text": "Kaikki virheellisillä heitoilla mahdollisesti tulleet rangaistukset lasketaan tulokseen ja siihen lisätään rangaistukset virheellisestä pelistä.",
+    "entities": [
+      [
+        78,
+        87,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos varsinaista tiitä ei ole, tiialue ulottuu 3 metriä tiilinjasta kohtisuoraan taaksepäin.",
+    "entities": [
+      [
+        30,
+        37,
+        "AREA"
+      ],
+      [
+        46,
+        54,
+        "MEASUREMENT"
+      ]
+    ]
+  },
+  {
+    "text": "802.07 Heittoasento\n\nA.",
+    "entities": [
+      [
+        0,
+        6,
+        "RULE_REF"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaajien jakaminen ryhmiin ja lohkoihin\n1.07 Pelin keskeyttäminen\n1.08 Karsinta jatkokierroksille\n1.09",
+    "entities": [
+      [
+        41,
+        45,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heitetyn kiekon paikka on pelialueella (in-bounds) alle metrin päässä OB-viivasta, lien voi siirtää mihin kohtaan tahansa 1 metrin janalle, joka alkaa OB-viivastaja kulkee kohtisuoraan kiekon kautta.",
+    "entities": [
+      [
+        13,
+        19,
+        "EQUIPMENT"
+      ],
+      [
+        30,
+        42,
+        "AREA"
+      ],
+      [
+        44,
+        53,
+        "PRODUCT"
+      ],
+      [
+        60,
+        73,
+        "MEASUREMENT"
+      ],
+      [
+        74,
+        85,
+        "PRODUCT"
+      ],
+      [
+        87,
+        91,
+        "GAME_CONCEPT"
+      ],
+      [
+        126,
+        134,
+        "MEASUREMENT"
+      ],
+      [
+        155,
+        168,
+        "PERSON"
+      ],
+      [
+        189,
+        195,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Jos heiton lentorata, heiton paikka tai heiton status on epäselvä, ratkaistaan tilanne ryhmän päätöksellä.",
+    "entities": [
+      [
+        4,
+        10,
+        "THROW_TYPE"
+      ],
+      [
+        22,
+        28,
+        "THROW_TYPE"
+      ],
+      [
+        40,
+        46,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos viiva on hazardin ja OB:n välinen rajaviiva, viiva on osa OB-aluetta.",
+    "entities": [
+      [
+        25,
+        29,
+        "PRODUCT"
+      ],
+      [
+        62,
+        72,
+        "LOC"
+      ]
+    ]
+  },
+  {
+    "text": "Kilpailun aikana ryhmä ei saa ohittaa edellä pelaavaa ryhmää, ellei virallinen toimitsija niin määrää tai edellä oleva ryhmä väistä sääntöjen edellyttämän syyn vuoksi.",
+    "entities": [
+      [
+        68,
+        89,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Jos rikkeestä annetaan varoitus, riittää että yksi pelaaja huomauttaa virheestä.",
+    "entities": [
+      [
+        23,
+        31,
+        "PENALTY"
+      ],
+      [
+        46,
+        50,
+        "CARDINAL"
+      ],
+      [
+        51,
+        58,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Haitan siirtäminen\n803.02 Vapautus haitasta\n803.03 Radan vahingoittaminen\n\n804 Määrätyt reitit\n\n804.01 Määrätyt reitit (mandot)\n\n805",
+    "entities": [
+      [
+        19,
+        25,
+        "RULE_REF"
+      ],
+      [
+        44,
+        50,
+        "RULE_REF"
+      ],
+      [
+        75,
+        78,
+        "CARDINAL"
+      ],
+      [
+        79,
+        94,
+        "AREA"
+      ],
+      [
+        96,
+        102,
+        "RULE_REF"
+      ],
+      [
+        103,
+        118,
+        "AREA"
+      ],
+      [
+        120,
+        126,
+        "AREA"
+      ],
+      [
+        129,
+        132,
+        "CARDINAL"
+      ]
+    ]
+  },
+  {
+    "text": "Pelaaja voi huomauttaa oman ryhmänsä pelaajan virheestä ilmoittamalla virheestä koko ryhmälle.",
+    "entities": [
+      [
+        37,
+        45,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Tilapäinen haitta-alue on mikä tahansa kilpailunjohtajan määrittämä alue, josta lien voi siirtää ilman rangaistusta halutessaan.",
+    "entities": [
+      [
+        0,
+        22,
+        "AREA"
+      ],
+      [
+        39,
+        56,
+        "ROLE"
+      ],
+      [
+        80,
+        84,
+        "GAME_CONCEPT"
+      ]
+    ]
+  },
+  {
+    "text": "Myöhemmästä saman säännön rikkomisesta seuraa yksi tai useampia rangaistusheittoja.",
+    "entities": [
+      [
+        46,
+        50,
+        "CARDINAL"
+      ],
+      [
+        64,
+        82,
+        "PENALTY"
+      ]
+    ]
+  },
+  {
+    "text": "H. Toisen pelaajan heittämän kiekon saa siirtää, mikäli se on heittopaikalla tai sen takana.",
+    "entities": [
+      [
+        0,
+        9,
+        "PERSON"
+      ],
+      [
+        10,
+        18,
+        "ROLE"
+      ],
+      [
+        29,
+        35,
+        "EQUIPMENT"
+      ]
+    ]
+  },
+  {
+    "text": "Euroopassa PDGA Europe Tour Managerilta eventsupport@pdga.com.",
+    "entities": [
+      [
+        0,
+        10,
+        "LOC"
+      ],
+      [
+        16,
+        61,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "text": "Kun sääntöjen mukainen heittoasento on saavutettu, pelaaja ei saa siirtää haittoja tehdäkseen tilaa heittoliikkeelle.",
+    "entities": [
+      [
+        23,
+        35,
+        "THROW_TYPE"
+      ],
+      [
+        51,
+        58,
+        "ROLE"
+      ]
+    ]
+  },
+  {
+    "text": "Kiekon pudottaminen ei ole harjoitusheitto.",
+    "entities": [
+      [
+        27,
+        42,
+        "THROW_TYPE"
+      ]
+    ]
+  },
+  {
+    "text": "Tulosten kirjaaminen\n\n809",
+    "entities": [
+      [
+        22,
+        25,
+        "CARDINAL"
+      ]
+    ]
+  }
+]
