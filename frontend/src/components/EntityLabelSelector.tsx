@@ -12,21 +12,61 @@ type EntityLabelSelectorProps = {
   onSelect: (label: string) => void;
   onClose: () => void;
   anchorPosition: Position;
+  /** Optional callback to remove the label entirely (unlabel the entity) */
+  onRemove?: () => void;
 };
 
 /**
  * Dropdown selector for changing an entity's label
  * Uses a Portal to render outside the DOM hierarchy for proper positioning
  */
+// Popup dimensions (approximate max values)
+const POPUP_WIDTH = 256; // w-64 = 16rem = 256px
+const POPUP_MAX_HEIGHT = 320; // max-h-80 = 20rem = 320px
+const VIEWPORT_PADDING = 8;
+
+/**
+ * Adjusts position to keep popup within viewport bounds
+ */
+function adjustPositionToViewport(
+  position: Position,
+  popupWidth = POPUP_WIDTH,
+  popupHeight = POPUP_MAX_HEIGHT
+): Position {
+  const adjusted = { ...position };
+
+  // Check right boundary - shift left if needed
+  if (position.left + popupWidth > window.innerWidth - VIEWPORT_PADDING) {
+    adjusted.left = Math.max(VIEWPORT_PADDING, window.innerWidth - popupWidth - VIEWPORT_PADDING);
+  }
+
+  // Check left boundary
+  adjusted.left = Math.max(VIEWPORT_PADDING, adjusted.left);
+
+  // Check bottom boundary - flip to above if not enough space below
+  if (position.top + popupHeight > window.innerHeight - VIEWPORT_PADDING) {
+    // Calculate how much space we have above the anchor
+    // The anchor is at position.top - 4 (we added 4px offset when positioning)
+    const anchorTop = position.top - 4;
+    adjusted.top = Math.max(VIEWPORT_PADDING, anchorTop - popupHeight - 4);
+  }
+
+  return adjusted;
+}
+
 export function EntityLabelSelector({
   currentLabel,
   onSelect,
   onClose,
   anchorPosition,
+  onRemove,
 }: EntityLabelSelectorProps) {
   const [search, setSearch] = useState("");
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+
+  // Calculate adjusted position to stay within viewport
+  const adjustedPosition = adjustPositionToViewport(anchorPosition);
 
   const allLabels = getAllEntityLabels();
 
@@ -75,31 +115,46 @@ export function EntityLabelSelector({
     onClose();
   };
 
+  const handleRemove = () => {
+    if (onRemove) {
+      onRemove();
+    }
+    onClose();
+  };
+
   const dropdown = (
     <div
       ref={containerRef}
+      data-entity-selector
+      role="dialog"
+      aria-modal="false"
+      aria-label={currentLabel ? `Change entity label from ${currentLabel}` : "Select entity label"}
       style={{
         position: "fixed",
-        top: anchorPosition.top,
-        left: anchorPosition.left,
+        top: adjustedPosition.top,
+        left: adjustedPosition.left,
         zIndex: 9999,
       }}
-      className="bg-white rounded-lg shadow-lg border border-gray-200 w-64 max-h-80 overflow-hidden"
+      className="bg-white rounded-lg shadow-lg border border-gray-200 w-64 max-h-80 flex flex-col"
     >
       {/* Search input */}
-      <div className="p-2 border-b border-gray-200">
+      <div className="p-2 border-b border-gray-200 flex-shrink-0">
         <input
           ref={inputRef}
           type="text"
           placeholder="Search labels..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
+          aria-label="Search entity labels"
           className="w-full px-2 py-1 text-sm border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
+        <div className="mt-1 text-xs text-gray-500">
+          {filteredLabels.length} {filteredLabels.length === 1 ? "label" : "labels"} available
+        </div>
       </div>
 
       {/* Labels list */}
-      <div className="overflow-y-auto max-h-60">
+      <div className="overflow-y-auto flex-1 min-h-0">
         {/* PDGA Labels */}
         {pdgaLabels.length > 0 && (
           <div className="p-2">
@@ -159,6 +214,18 @@ export function EntityLabelSelector({
           <div className="p-4 text-center text-sm text-gray-500">No labels found</div>
         )}
       </div>
+
+      {/* Remove label button - only shown when onRemove is provided */}
+      {onRemove && (
+        <div className="p-2 border-t border-gray-200 flex-shrink-0">
+          <button
+            onClick={handleRemove}
+            className="w-full px-3 py-2 text-sm text-red-600 bg-red-50 border border-red-200 rounded hover:bg-red-100 focus:outline-none focus:ring-2 focus:ring-red-500 transition-colors"
+          >
+            Remove label
+          </button>
+        </div>
+      )}
     </div>
   );
 

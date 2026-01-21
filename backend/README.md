@@ -246,6 +246,16 @@ python prepare_training_data.py ../../docs/pdga.txt --output data/training_data.
 
 Use the Training Data Editor frontend to review and correct the annotations in `data/training_data.json`.
 
+### Quick retrain (steps 3-5 combined)
+
+After editing the training data, you can run all the following steps with a single command:
+
+```bash
+./retrain.sh
+```
+
+This script will convert the JSON to spaCy format, train the model, and restart Docker to load it.
+
 ### 3. Convert edited JSON to spaCy format
 
 ```bash

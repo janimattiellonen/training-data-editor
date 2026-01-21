@@ -8,6 +8,14 @@ type TrainingExampleProps = {
   isModified?: boolean;
   editable?: boolean;
   onEntityLabelChange?: (entityIndex: number, newLabel: string) => void;
+  onAddEntity?: (start: number, end: number, label: string) => void;
+  onReplaceEntities?: (
+    entityIndicesToRemove: number[],
+    newStart: number,
+    newEnd: number,
+    newLabel: string
+  ) => void;
+  onRemoveEntity?: (entityIndex: number) => void;
 };
 
 /**
@@ -19,6 +27,9 @@ export function TrainingExample({
   isModified = false,
   editable = false,
   onEntityLabelChange,
+  onAddEntity,
+  onReplaceEntities,
+  onRemoveEntity,
 }: TrainingExampleProps) {
   // Get unique entity labels in this example
   const uniqueLabels = [...new Set(example.entities.map(([, , label]) => label))];
@@ -55,6 +66,9 @@ export function TrainingExample({
           entities={example.entities}
           editable={editable}
           onEntityLabelChange={onEntityLabelChange}
+          onAddEntity={onAddEntity}
+          onReplaceEntities={onReplaceEntities}
+          onRemoveEntity={onRemoveEntity}
         />
       </div>
 

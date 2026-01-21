@@ -28,6 +28,9 @@ export function EditorPage() {
     canUndo,
     canRedo,
     updateEntityLabel,
+    addEntity,
+    removeEntity,
+    replaceEntities,
     undo,
     redo,
     getChangesToSave,
@@ -137,6 +140,36 @@ export function EditorPage() {
       updateEntityLabel(exampleIndex, entityIndex, newLabel);
     },
     [updateEntityLabel]
+  );
+
+  // Handle adding a new entity
+  const handleAddEntity = useCallback(
+    (exampleIndex: number, start: number, end: number, label: string) => {
+      addEntity(exampleIndex, start, end, label);
+    },
+    [addEntity]
+  );
+
+  // Handle replacing/merging entities
+  const handleReplaceEntities = useCallback(
+    (
+      exampleIndex: number,
+      entityIndicesToRemove: number[],
+      newStart: number,
+      newEnd: number,
+      newLabel: string
+    ) => {
+      replaceEntities(exampleIndex, entityIndicesToRemove, newStart, newEnd, newLabel);
+    },
+    [replaceEntities]
+  );
+
+  // Handle removing an entity (unlabeling)
+  const handleRemoveEntity = useCallback(
+    (exampleIndex: number, entityIndex: number) => {
+      removeEntity(exampleIndex, entityIndex);
+    },
+    [removeEntity]
   );
 
   // Label toggle handlers
@@ -296,7 +329,9 @@ export function EditorPage() {
 
       {/* Editing hint */}
       <div className="mb-4 p-3 bg-blue-50 text-blue-700 text-sm rounded-lg border border-blue-200">
-        <strong>Tip:</strong> Click on any entity label to change its classification.
+        <strong>Tip:</strong> Click on any entity label to change its classification. Select text
+        (including labeled and unlabeled parts) to create new entities or extend/merge existing
+        ones.
       </div>
 
       {/* Examples */}
@@ -315,6 +350,19 @@ export function EditorPage() {
                 onEntityLabelChange={(entityIndex, newLabel) =>
                   handleEntityLabelChange(originalIndex, entityIndex, newLabel)
                 }
+                onAddEntity={(start, end, label) =>
+                  handleAddEntity(originalIndex, start, end, label)
+                }
+                onReplaceEntities={(entityIndicesToRemove, newStart, newEnd, newLabel) =>
+                  handleReplaceEntities(
+                    originalIndex,
+                    entityIndicesToRemove,
+                    newStart,
+                    newEnd,
+                    newLabel
+                  )
+                }
+                onRemoveEntity={(entityIndex) => handleRemoveEntity(originalIndex, entityIndex)}
               />
             ))}
           </div>
