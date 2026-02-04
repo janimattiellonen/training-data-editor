@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  backend:
+    build: .
+    ports:
+      - "8987:8987"
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    environment:
+      - DATA_FILE=/app/data/training_data.json
+      - MODEL_PATH=/app/output/model-best
+    restart: unless-stopped
